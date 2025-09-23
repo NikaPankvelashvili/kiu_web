@@ -1,4 +1,3 @@
-import { TestClientComponent } from '@/components/TestClientComponent';
 import { getI18n } from '@/locales/server';
 import { CiFaceSmile } from 'react-icons/ci';
 
@@ -11,7 +10,6 @@ export default async function Home() {
         <CiFaceSmile color="yellow" fontSize={70} />
         {t('hello')}
       </h1>
-      <TestClientComponent />
     </div>
   );
 }

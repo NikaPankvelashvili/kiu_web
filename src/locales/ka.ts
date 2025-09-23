@@ -1,3 +1,15 @@
 export default {
   hello: 'გამარჯობა',
+  programs: "პროგრამები",
+  bachelors: "საბაკალავრო",
+  masters: "სამაგისტრო",
+  doctorate: "სადოქტორო",
+  singleCycle: "ერთსაფეხურიანი",
+  admission: "მიღება",
+  students: "სტუდენტები",
+  campus: "კამპუსი",
+  about: "KIU შესახებ",
+  projects: "პროექტები",
+  news: "სიახლეები",
+  vacancies: "ვაკანსიები",
 } as const;
