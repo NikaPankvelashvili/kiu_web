@@ -8,7 +8,6 @@
 }
 
 
-
 .carouselWrapper :global(.carousel-indicators) {
   position: absolute;
   bottom: 20px;
@@ -18,21 +17,27 @@
   width: auto;
   justify-content: flex-end;
   padding: 0 10px;
+  z-index: 10; /* Ensure indicators are above other elements */
 }
 
-.carouselWrapper :global(.carousel-indicators li) {
-  margin: 0 5px;
+.carouselWrapper :global(.carousel-indicators button) {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.5);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  padding: 0;
+  margin: 0 5px;
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  transition: background-color 1s ease !important;
+  text-indent: -999px; /* Hides default text like "Go to slide 1" */
+  background-clip: padding-box !important;
 }
 
 .carouselWrapper :global(.carousel-indicators .active) {
   background-color: white;
   border-color: white;
+  width: 10px !important;
+  height: 10px !important;
 }
 
 .carouselCaption {
