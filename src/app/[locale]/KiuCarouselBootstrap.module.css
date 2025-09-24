@@ -6,3 +6,45 @@
   overflow: hidden;
   position: relative;
 }
+
+
+
+.carouselWrapper :global(.carousel-indicators) {
+  position: absolute;
+  bottom: 20px;
+  left: auto;
+  right: 20px;
+  margin: 0;
+  width: auto;
+  justify-content: flex-end;
+  padding: 0 10px;
+}
+
+.carouselWrapper :global(.carousel-indicators li) {
+  margin: 0 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.carouselWrapper :global(.carousel-indicators .active) {
+  background-color: white;
+  border-color: white;
+}
+
+.carouselCaption {
+  position: absolute;
+  top: 50%;
+  bottom: auto;
+  left: 5%;
+  right: auto;
+  transform: translateY(-50%);
+  text-align: left;
+  max-width: 500px;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.6);
+  color: white;
+}
