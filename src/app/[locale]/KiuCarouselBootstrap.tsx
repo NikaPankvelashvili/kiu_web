@@ -34,7 +34,7 @@ const slides: SlideContent[] = [
 
 export function KiuCarouselBootstrap() {
  return (
-    <div style={{ width: '800px', height: '400px', margin: 'auto' }}>
+    <div style={{ width: '100%', height: '400px', marginTop:'50px', marginBottom:'50px' , overflow: 'hidden', position: 'relative'}}>
          <Carousel interval={3000} controls={true} indicators={true}>
       {slides.map((slide) => (
         <Carousel.Item key={slide.id}>
