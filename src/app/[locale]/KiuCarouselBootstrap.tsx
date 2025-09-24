@@ -14,20 +14,20 @@ const slides: SlideContent[] = [
   {
     id: 1,
     imageSrc: '/city.jpg', // put the image in public.
-    title: 'Welcome to Kiu Web',
-    description: 'Discover amazing features and services.',
+    title: 'პირვერკურსელთა რეგისტრაცია დაიწყო',
+    description: 'სარეგისტრაციო ანკეტის შევსება შესაძლებელი იქნება 19 სექტემბრის ჩათვლით',
   },
   {
     id: 2,
     imageSrc: '/city.jpg',
-    title: 'Our Solutions',
-    description: 'Tailored to meet your needs.',
+    title: 'ჩვენ გთავაზობთ საუკეთესო პირობებს ჩვენს უნივერსიტეტში',
+    description: 'მოგეცემათ ულევი შესაძლებლობები რათა აიხდინოთ ყველა თქვენი ოცნებები.',
   },
   {
     id: 3,
     imageSrc: '/city.jpg',
-    title: 'Connect with Us',
-    description: 'Be part of something great.',
+    title: 'აირჩიე 197',
+    description: 'მადლობა ყურადღებისთვის',
   },
 ];
 
