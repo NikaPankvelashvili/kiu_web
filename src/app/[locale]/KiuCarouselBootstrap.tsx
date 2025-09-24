@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import Carousel from 'react-bootstrap/Carousel';
 
 interface SlideContent {
   id: number;
@@ -33,13 +34,17 @@ const slides: SlideContent[] = [
 
 export function KiuCarouselBootstrap() {
  return (
-    <div style={{ width: '800px', height: '400px', border: '1px dashed grey', margin: 'auto' }}>
+    <div style={{ width: '800px', height: '400px', margin: 'auto' }}>
+         <Carousel interval={3000} controls={true} indicators={true}>
       {slides.map((slide) => (
+        <Carousel.Item key={slide.id}>
         <div key={slide.id} style={{ position: 'relative', width: '100%', height: '100%' }}>
           <Image src={slide.imageSrc} alt={slide.title} layout="fill" objectFit="cover" />
           <h3 style={{position: 'absolute', bottom: 20, left: 20, color: 'white',padding: '10px'}}>{slide.title}</h3>
         </div>
+        </Carousel.Item>
       ))}
+      </Carousel>
     </div>
   );
 }
