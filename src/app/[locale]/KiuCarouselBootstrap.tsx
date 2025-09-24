@@ -41,7 +41,19 @@ export function KiuCarouselBootstrap() {
         <div key={slide.id} style={{ position: 'relative', width: '400px', height: '100%' }}>
           <Image src={slide.imageSrc} alt={slide.title} layout="fill" objectFit="cover" />
         </div>
-         <Carousel.Caption>
+         <Carousel.Caption
+         style={{
+              position: 'absolute',
+              top: '50%',
+              bottom: 'auto',
+              left: '5%',
+              right: 'auto',
+              transform: 'translateY(-50%)',
+              textAlign: 'center',
+              maxWidth: '500px',
+              padding: '20px',
+              color: 'white'
+            }}>
           <h3 style={{position: 'absolute', bottom: 20, left: 20, color: 'white',padding: '10px'}}>{slide.title}</h3>
           <p>{slide.description}</p>
          </Carousel.Caption>
