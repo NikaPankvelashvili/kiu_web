@@ -3,6 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Carousel from 'react-bootstrap/Carousel';
+import styles from './KiuCarouselBootstrap.module.css';
 
 interface SlideContent {
   id: number;
@@ -34,7 +35,7 @@ const slides: SlideContent[] = [
 
 export function KiuCarouselBootstrap() {
  return (
-    <div style={{ width: '100%', height: '400px', marginTop:'50px', marginBottom:'50px' , overflow: 'hidden', position: 'relative'}}>
+    <div className={styles.carouselWrapper}>
          <Carousel interval={3000} controls={true} indicators={true}>
       {slides.map((slide) => (
         <Carousel.Item key={slide.id}>
