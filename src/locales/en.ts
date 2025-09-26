@@ -1,3 +1,15 @@
 export default {
   hello: 'Hello',
+  programs: "PROGRAMS",
+  bachelors: "Bachelors",
+  masters: "Masters",
+  doctorate: "Doctorate",
+  singleCycle: "Single-cycle",
+  admission: "ADMISSION",
+  students: "STUDENTS",
+  campus: "CAMPUS",
+  about: "About KIU",
+  projects: "Projects",
+  news: "News",
+  vacancies: "Vacancies",
 } as const;
