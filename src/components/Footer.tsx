@@ -1,5 +1,3 @@
-"use client";
-
 import { CiLocationOn } from "react-icons/ci";
 import { FaPhone, FaRegEnvelope } from "react-icons/fa6";
 import { LuFacebook, LuLinkedin, LuYoutube } from "react-icons/lu";
@@ -7,7 +5,7 @@ import { LuFacebook, LuLinkedin, LuYoutube } from "react-icons/lu";
 export default function Footer() {
   
   return (
-    <footer className="bg-slate-800 text-white py-8 px-6">
+    <footer className="bg-slate-800 text-white py-6 px-6">
       {/* Top Section - Connect With Us */}
       <div className="flex items-center gap-4 mb-6">
         <span>Connect With Us:</span>
@@ -40,19 +38,19 @@ export default function Footer() {
       </div>
       
       {/* Separator Line */}
-      <div className="border-t border-gray-400/50 mb-8"></div>
+      <div className="border-t border-gray-400/50 mb-6"></div>
       
       {/* Bottom Section - Three Columns */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
 
         {/* Column 1: Logo */}
-        <div className="flex flex-col justify-between items-start space-y-4 border-r border-gray-400/50 mr-10">
-          <img src="/logo-white-01.svg" alt="University Logo" className="h-16 w-auto" />
+        <div className="hidden md:flex flex-col justify-between items-start space-y-4 border-r border-gray-400/50 mr-10">
+          <img src="/logo-white-01.svg" alt="University Logo" className="h-18 w-auto" />
           <p className="text-sm">2025 kiu.edu.ge © All rights reserved</p>
         </div>
 
         {/* Column 2: Useful Links */}
-        <div className="flex flex-col space-y-3 border-r border-gray-400/50 mr-10">
+        <div className="flex flex-col space-y-3 border-b md:border-b-0 md:border-r border-gray-400/50 pb-8 md:pb-0 md:mr-10">
           <h3 className="text-3xl font-medium mb-6">Useful links</h3>
           <ul className="space-y-2 text-sm">
             <li>
