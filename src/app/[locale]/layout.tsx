@@ -4,6 +4,7 @@ import './globals.css';
 import { I18nProviderClient } from '@/locales/client';
 import { ReactNode } from 'react';
 import Navbar from '@/components/navbar/Navbar';
+import Footer from '@/components/footer/Footer';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -37,6 +38,7 @@ export default async function RootLayout({
           <main>
             {children}
           </main>
+          <Footer />
         </body>
       </I18nProviderClient>
     </html>
