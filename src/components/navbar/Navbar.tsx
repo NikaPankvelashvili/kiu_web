@@ -49,7 +49,7 @@ export default function Navbar() {
                 </div>
                 <Link href="#">{t('admission')}</Link>
                 <Link href="#">{t('students')}</Link>
-                <Link href="#">{t('campus')}</Link>
+                <Link href="/campus">{t('campus')}</Link>
               </div>
             </div>
 
