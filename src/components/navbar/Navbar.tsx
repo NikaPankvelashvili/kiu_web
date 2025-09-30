@@ -26,7 +26,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className={`w-full transition-all duration-300 ${isScrolled ? 'opacity-0 -translate-y-full' : 'opacity-100 translate-y-0'}`}>
+      <nav className={`w-full transition-all duration-300 ${isScrolled ? 'opacity-0 -translate-y-full' : 'opacity-100 translate-y-0'} z-[9999]`}>
         <div className="max-w-7xl mx-auto px-4">
           <div className="hidden md:flex justify-between items-center py-4">
             <div className="flex items-center lg:gap-8 flex-wrap">
@@ -47,7 +47,7 @@ export default function Navbar() {
                     <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
                   </div>
                 </div>
-                <Link href="#">{t('admission')}</Link>
+                <Link href="/admission">{t('admission')}</Link>
                 <Link href="#">{t('students')}</Link>
                 <Link href="/campus">{t('campus')}</Link>
               </div>
@@ -109,7 +109,7 @@ export default function Navbar() {
                 </div>
               </div>
             </div>
-            <Link href="#">{t('admission')}</Link>
+            <Link href="/admission">{t('admission')}</Link>
             <Link href="#">{t('students')}</Link>
             <Link href="#">{t('campus')}</Link>
             <div className="border-t pt-3 flex flex-col gap-3 text-sm">
@@ -131,17 +131,18 @@ export default function Navbar() {
           <div className="flex justify-between items-center">
             <div className="flex gap-6 font-semibold text-kiuMainLight text-base">
               <div className="relative group">
-                <button className="cursor-pointer hover:text-kiuMainDark transition-colors">
+                <button className="cursor-pointer hover:text-kiuMainDark transition-colors whitespace-nowrap">
                   {t('programs')}
+                  <RiArrowDropDownLine className="inline w-6 h-6" />
                 </button>
-                <div className="absolute top-full left-0 mt-2 bg-white shadow-lg rounded-md py-2 min-w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainDark hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainDark hover:bg-gray-100 transition-colors">{t('masters')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainDark hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainDark hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
+                <div className="absolute top-full left-0 mt-2 bg-white shadow-lg min-w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
+                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('masters')}</Link>
+                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
+                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
                 </div>
               </div>
-              <Link href="#">{t('admission')}</Link>
+              <Link href="/admission">{t('admission')}</Link>
               <Link href="#">{t('students')}</Link>
               <Link href="#">{t('campus')}</Link>
             </div>
