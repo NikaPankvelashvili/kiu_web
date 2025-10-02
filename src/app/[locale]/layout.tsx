@@ -3,7 +3,8 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { I18nProviderClient } from '@/locales/client';
 import { ReactNode } from 'react';
-import Footer from '@/components/Footer';
+import Navbar from '@/components/navbar/Navbar';
+import Footer from '@/components/footer/Footer';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -31,9 +32,10 @@ export default async function RootLayout({
 
   return (
     <html lang={locale}>
-      <I18nProviderClient locale={locale}>
-        <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-          <main>
+      <I18nProviderClient locale={locale}
+        <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
+          <Navbar />
+          <main className="flex-1">
             {children}
           </main>
           <Footer />
