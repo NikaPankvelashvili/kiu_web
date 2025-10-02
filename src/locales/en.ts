@@ -13,6 +13,16 @@ export default {
   news: "News",
   vacancies: "Vacancies",
 
+  // NAVIGATION LINKS FOR ADMISSION PAGE
+  admission_through_the_unified_national_examinations: "Admission through the unified national examinations",
+  admission_without_the_unified_national_examinations: "Admission without the unified national examinations",
+  for_georgian_citizens: "For Georgian citizens",
+  for_foreign_citzens: "For foreign citizens",
+  admission_to_masters_programs: "Admission to masters programs",
+  admission_without_the_unified_graduate_examinations: "Admission without the unified graduate examinations",
+  KIU_scholarships_for_foreign_citizens: "KIU scholarships for foreign citizens",
+  KIU_scolarship: "KIU scolarship",
+
   // Footer translations
   connectWithUs: "Connect With Us:",
   allRightsReserved: "All rights reserved",

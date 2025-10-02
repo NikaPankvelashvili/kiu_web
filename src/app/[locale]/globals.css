@@ -4,6 +4,8 @@
   --kiuMainLight: #337AB7;
   --kiuMainDark: #1B3D6E;
   --kiuFooter: #192735;
+  --kiuGreenLight: #80b918;
+  --kiuGreenDark: #2B9348;
 }
 
 @theme inline {
@@ -11,7 +13,8 @@
   --font-mono: var(--font-geist-mono);
   --color-kiuMainLight: var(--kiuMainLight);
   --color-kiuMainDark: var(--kiuMainDark);
-  --color-kiuFooter: var(--kiuFooter);
+  --color-kiuGreenLight: var(--kiuGreenLight);
+  --color-kiuGreenDark: var(--kiuGreenDark);
 }
 
 @media (prefers-color-scheme: dark) {
