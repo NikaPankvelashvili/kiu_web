@@ -33,7 +33,7 @@ export default async function RootLayout({
 
   return (
     <html lang={locale}>
-      <I18nProviderClient locale={locale}
+      <I18nProviderClient locale={locale}>
         <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
           <NewsProvider>
             <Navbar />
