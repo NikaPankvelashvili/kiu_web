@@ -62,7 +62,7 @@ export default function Navbar() {
               <div className="hidden md:flex gap-6 py-2 text-kiuMainDark font-medium whitespace-nowrap">
                 <Link href="#">{t('about')}</Link>
                 <Link href="#">{t('projects')}</Link>
-                <Link href="#">{t('news')}</Link>
+                <Link href="/news">{t('news')}</Link>
                 <Link href="#">{t('vacancies')}</Link>
               </div>
             </div>

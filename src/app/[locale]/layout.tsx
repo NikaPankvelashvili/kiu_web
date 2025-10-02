@@ -5,6 +5,7 @@ import { I18nProviderClient } from '@/locales/client';
 import { ReactNode } from 'react';
 import Navbar from '@/components/navbar/Navbar';
 import Footer from '@/components/footer/Footer';
+import { NewsProvider } from './context/NewsContext';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -34,11 +35,13 @@ export default async function RootLayout({
     <html lang={locale}>
       <I18nProviderClient locale={locale}
         <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
-          <Navbar />
-          <main className="flex-1">
-            {children}
-          </main>
-          <Footer />
+          <NewsProvider>
+            <Navbar />
+            <main className="flex-1">
+              {children}
+            </main>
+            <Footer />
+          </NewsProvider>
         </body>
       </I18nProviderClient>
     </html>
