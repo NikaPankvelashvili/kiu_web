@@ -5,6 +5,8 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import ProgramTabs from '../../../components/for_students/ProgramTabs';
 import ProgramHeader from '../../../components/for_students/ProgramHeader';
 import ProgramContentArea from '../../../components/for_students/ProgramContentArea';
+import Footer from '@/components/footer/Footer';
+import Navbar from '@/components/navbar/Navbar';
 
 const Program: React.FC = () => {
     const router = useRouter();
@@ -138,6 +140,7 @@ const Program: React.FC = () => {
 
     return (
         <main>
+            <Navbar></Navbar>
             <ProgramHeader onStudentsHomeClick={handleStudentsHomeClick} /> {/* Pass the new handler */}
 
             <div className="max-w-7xl mx-auto px-4 mt-16 md:mt-12">
@@ -185,7 +188,9 @@ const Program: React.FC = () => {
 
                 <ProgramContentArea activeTab={activeTab} />
             </div>
+            <Footer></Footer>
         </main>
+        
     );
 };
 
