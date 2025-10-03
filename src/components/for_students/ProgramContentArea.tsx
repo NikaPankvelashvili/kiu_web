@@ -24,7 +24,44 @@ const ProgramContentArea: React.FC<ProgramContentAreaProps> = ({ activeTab }) =>
             {activeTab === 'internal-mobility' && (
                 <div className="space-y-4">
                     <h2 className='text-2xl font-semibold'>Internal Mobility</h2>
-                    <p className='mt-2'>Details about internal mobility options, such as changing departments or campuses within the institution.</p>
+                    <p className='mt-2'>
+                        Kutaisi International 
+                        University is announcing internal mobility for the
+                        2024-25 Academic Year Spring Semester
+                        The registration form for students who wish to register 
+                        for internal mobility will open on February 3rd at 09:00.
+                        Please see the online registration form for
+                        2023-24 Academic Year Spring Semester internal mobility
+<span><a href="https://forms.office.com/pages/responsepage.aspx?id=oTuhtXxiWEOLb8wJAn_zr-y-vUI5HZFEqRjEUuaVDqhUNktNQjNYRVFTSlMyVURWTFdCU1hORDdHNC4u&route=shorturl">here</a></span></p>
+
+                <p>Registration Period: February 3rd 09:00 - February 7th 18:00
+
+ 
+
+Interview with students registered for internal mobility: February 10-13.
+
+ 
+</p>
+<p>
+For questions regarding the educational program, credit transfer and interview please contact:
+Bachelors program: Mathematics
+E-mail: math@kiu.edu.ge
+Tel: 511 134 197</p>
+<p>Bachelor’s program: Computer Science
+E-mail: cs@kiu.edu.ge
+Tel: 511 135 197
+
+</p>
+<p>Bachelor’s program: Management
+E-mail: mgmt.admin@kiu.edu.ge
+Tel: 599 909 599
+
+</p>
+<p>
+    For additional questions please contact:    
+E-mail: oss@kiu.edu.ge
+Tel: 511 133 197
+</p>
                 </div>
             )}
             {activeTab === 'external-mobility' && (
