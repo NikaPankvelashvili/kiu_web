@@ -24,3 +24,12 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.kiu-banner-bg {
+    background-color: #0d1a49;
+}
+.kiu-banner-image {
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8;
+}
