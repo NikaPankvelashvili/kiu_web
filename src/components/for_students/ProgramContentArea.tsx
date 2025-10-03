@@ -11,7 +11,7 @@ const ProgramContentArea: React.FC<ProgramContentAreaProps> = ({ activeTab }) =>
         <div className="py-8">
             {activeTab === 'legal-directory' && (
                 <div className="space-y-4">
-                        <li className="text-blue"><a href="">general academic regulations</a></li>
+                        <li><a href="">general academic regulations</a></li>
                         <li className="text-blue"><a href="">dormitory regulations</a></li>
                 </div>
             )}
@@ -20,6 +20,7 @@ const ProgramContentArea: React.FC<ProgramContentAreaProps> = ({ activeTab }) =>
             {activeTab === 'academic-mobility' && (
                 <div className="space-y-4"></div>
             )}
+
             {activeTab === 'internal-mobility' && (
                 <div className="space-y-4">
                     <h2 className='text-2xl font-semibold'>Internal Mobility</h2>
@@ -29,7 +30,18 @@ const ProgramContentArea: React.FC<ProgramContentAreaProps> = ({ activeTab }) =>
             {activeTab === 'external-mobility' && (
                 <div className="space-y-4">
                     <h2 className='text-2xl font-semibold'>External Mobility</h2>
-                    <p className='mt-2'>Information about external mobility programs, such as international exchange opportunities with other universities.</p>
+                    <p className='mt-2'>
+                    Admission to Kutaisi International University
+                    through external mobility is available
+                    twice a year, during the fall and spring semesters.
+                    The deadlines for external mobility applications are
+                    set by the Education Management Information System (EMIS).
+                    </p>
+                    <p>
+                        To enroll in Kutaisi 
+                        International University with external mobility, 
+                        students are required to register online through the portal:
+                       <span><a href="https://students.emis.ge/" aria-label='sorry, but these guys do not have working link for this either.'>students.emis.ge</a></span> </p>
                 </div>
             )}
 
