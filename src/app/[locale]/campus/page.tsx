@@ -1,196 +1,203 @@
+import CampusCard from "@/components/cards/CampusCard";
+import Banner from "@/components/shared/Banner";
+
 export default function CampusPage() {
   return (
     <div className="relative bg-white">
 
-      <div>
-        <img src="/assets/3.jpg" alt="Campus" className="h-96 w-full object-cover" />
-      </div>
-
-      <div className="text-left mt-8">
-        <p className="max-w-6xl mx-auto px-6 py-16 text-lg leading-relaxed text-gray-700">
+      {/* Hero Section */}
+      <Banner imageSrc="/assets/3.jpg" title="Campus" subtitle="life at georgia's most innovative university"/>
+      
+      {/* Enhanced Introduction Section */}
+      <div className="bg-gradient-to-b from-blue-50 to-white py-16">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            <div className="lg:col-span-2">
+              <h2 className="text-3xl font-bold text-blue-900 mb-6">Welcome to KIU Campus</h2>
+              <p className="text-lg leading-relaxed text-gray-700 mb-6">
           Kutaisi International University (KIU) currently offers the largest campus (university city within a city) 
           in the South Caucasus. The KIU campus is located near the center of Kutaisi city. The campus is spread over 
           160 hectares and is surrounded by a biodiverse area.
-
+              </p>
+              <p className="text-lg leading-relaxed text-gray-700 mb-6">
           The campus is conveniently located and easily accessible. It is located 25 kilometers from Kutaisi International 
           Airport and only three hours from Tbilisi. Kutaisi International Airport receives flights from various central 
-          cities in Europe and the world. Kutaisi has a bus station and a railway station with regular flights.
-
+                cities in Europe and the world.
+              </p>
+              <p className="text-lg leading-relaxed text-gray-700">
           KIU offers a technology-oriented educational ecosystem, comfortable and fully equipped living space. 
           The university includes modern and state-of-the-art laboratories, cafeterias, libraries, shared workspaces, 
-          an interactive learning management system, and infrastructure that are essential for high-quality teaching and research.
-        </p>
-      </div>
-
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-        <div className="absolute left-1/7 right-6/8 top-0 h-1.5 bg-[#337ab7]"></div>
-      </div>
-
-      {/* Sections */}
-      <div className="max-w-6xl mx-auto px-6 py-8">
-        {/* Campus Life */}
-        <div className="mb-10">
-          <h1 className="text-3xl font-bold text-black">Campus Life</h1>
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-20">
-            <p className="text-lg leading-relaxed md:w-3/5">
-              Student life at KIU offers a welcoming place for everyone.
-              Our campus is a vibrant community where students can engage in various activities,
-              have time to entertain themselves and study well at the same time, spend time with their peers doing
-              different projects. Enviroment and accomodation in our campus helps students grow to become well-rounded
-              humans with many big career oppurtunities. 
-            </p>
-            <figure className="md:w-2/5 w-full">
-              <img src="/assets/7.jpg" alt="Campus Life" className="w-full" />
-              <figcaption className="text-sm text-gray-600 mt-2">
-                Campus Life at KIU
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-        <div className="absolute left-1/7 right-7/10 top-0 h-1.5 bg-[#337ab7]"></div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 py-8">
-        {/* Sports & Athletics */}
-        <div className="mb-10">
-          <h1 className="text-3xl font-bold text-black">Sports & Athletics</h1>
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-20">
-            <p className="text-lg leading-relaxed md:w-3/5">
-              At KIU, we believe in the importance of physical fitness and teamwork.
-              Our sports programs offer a variety of activities, including soccer, basketball, athletics, table tennis,
-              boardgames like backgammon, monopoly and chess.
-              Students are encouraged to participate, whether at a competitive level or just for fun. 
-              The competitions are held every year.
-            </p>
-            <figure className="md:w-2/5 w-full">
-              <img src="/assets/5.jpg" alt="Sports & Athletics" className="w-full" />
-              <figcaption className="text-sm text-gray-600 mt-2">
-                Sports & Athletics at KIU
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-        <div className="absolute left-1/7 right-9/13 top-0 h-1.5 bg-[#337ab7]"></div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 py-8">
-      {/* Community & Clubs */}
-      <div className="mb-10">
-        <h1 className="text-3xl font-bold text-black">Community & Clubs</h1>
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-20">
-              <div className="text-lg leading-relaxed md:w-3/5">
-                KIU offers a wide range of clubs and organizations that cater to diverse interests.
-                Whether you're into arts, technology, or social issues, there's a place for you.
-                Joining a club is a great way to meet new people and develop your skills.
-                <h1 className="text-sm mt-2 mb-1">See championships held at KIU:</h1>
-                <ul className="list-none text-sm leading-relaxed md:w-3/5">
-                  <li>
-                    <a href="/en/sports/football">
-                      Football club championship series
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/en/sports/basketball">
-                      Basketball club championship series
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/en/sports/table-tennis">
-                      Table tennis championship
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/en/sports/chess">
-                      Universities Chess Club championship qualifiers
-                    </a>
-                  </li>
-                </ul>
+                and infrastructure that are essential for high-quality teaching and research.
+              </p>
+            </div>
+            <div className="lg:col-span-1">
+              <div className="relative group">
+                <img 
+                  src="/assets/stadium.jpg" 
+                  alt="KIU Campus Stadium" 
+                  className="w-full h-80 object-cover rounded-lg shadow-xl group-hover:shadow-2xl transition-shadow duration-300"
+                />
+                <div className="absolute inset-0 bg-blue-900/20 rounded-lg group-hover:bg-blue-900/10 transition-colors duration-300"></div>
+                <div className="absolute bottom-4 left-4 text-white">
+                  <p className="text-sm font-semibold drop-shadow-lg">Modern Sports Facilities</p>
+                </div>
               </div>
-            <figure className="md:w-2/5 w-full">
-              <img src="/assets/4.jpg" alt="Campus Life" className="w-full" />
-              <figcaption className="text-sm text-gray-600 mt-2">
-                Campus Life at KIU
-              </figcaption>
-            </figure>
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-        <div className="absolute left-1/7 right-5/6 top-0 h-1.5 bg-[#337ab7]"></div>
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
       </div>
 
-      <div className="max-w-6xl mx-auto px-6 py-8">
-        {/* Arts */}
-        <div className="mb-10">
-          <h1 className="text-3xl font-bold text-black">Arts</h1>
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-20">
-            <p className="text-lg leading-relaxed md:w-3/5">
-              The arts are an integral part of campus life at KIU.
-              We host various events, including music concerts and art exhibitions.
-              Our campus provides opportunities for students to express their creativity and appreciate the arts.
+      <CampusCard
+        title="Health & Wellness"
+        description1="At KIU, we prioritize the health and well-being of our students.
+        Our campus offers various resources, including counseling services, fitness facilities,
+        and wellness programs designed to support student success."
+        description2="We believe that a healthy mind and body are essential for academic success.
+        Our comprehensive wellness approach ensures students thrive both academically and personally."
+        list={[
+          "1. Counseling Services",
+          "2. Fitness Facilities",
+          "3. Wellness Programs",
+          "4. Health Education"
+        ]}
+        imageSrc1="/assets/6.jpg"
+        imageDesc1="a. Health and wellness facilities at KIU campus"
+        imageSrc2="/assets/3.jpg"
+        imageDesc2="b. Campus environment and wellness programs"
+      />  
+
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
+      </div>
+
+      <CampusCard
+        title="Health & Wellness"
+        description1="At KIU, we prioritize the health and well-being of our students.
+        Our campus offers various resources, including counseling services, fitness facilities,
+        and wellness programs designed to support student success."
+        description2="We believe that a healthy mind and body are essential for academic success.
+        Our comprehensive wellness approach ensures students thrive both academically and personally."
+        list={[
+          "1. Counseling Services",
+          "2. Fitness Facilities",
+          "3. Wellness Programs",
+          "4. Health Education"
+        ]}
+        imageSrc1="/assets/6.jpg"
+        imageDesc1="a. Health and wellness facilities at KIU campus"
+        imageSrc2="/assets/3.jpg"
+        imageDesc2="b. Campus environment and wellness programs"
+      />  
+
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
+      </div>
+
+      <CampusCard
+        title="Health & Wellness"
+        description1="At KIU, we prioritize the health and well-being of our students.
+        Our campus offers various resources, including counseling services, fitness facilities,
+        and wellness programs designed to support student success."
+        description2="We believe that a healthy mind and body are essential for academic success.
+        Our comprehensive wellness approach ensures students thrive both academically and personally."
+        list={[
+          "1. Counseling Services",
+          "2. Fitness Facilities",
+          "3. Wellness Programs",
+          "4. Health Education"
+        ]}
+        imageSrc1="/assets/6.jpg"
+        imageDesc1="a. Health and wellness facilities at KIU campus"
+        imageSrc2="/assets/3.jpg"
+        imageDesc2="b. Campus environment and wellness programs"
+      />  
+
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
+      </div>
+
+      <CampusCard
+        title="Health & Wellness"
+        description1="At KIU, we prioritize the health and well-being of our students.
+        Our campus offers various resources, including counseling services, fitness facilities,
+        and wellness programs designed to support student success."
+        description2="We believe that a healthy mind and body are essential for academic success.
+        Our comprehensive wellness approach ensures students thrive both academically and personally."
+        list={[
+          "1. Counseling Services",
+          "2. Fitness Facilities",
+          "3. Wellness Programs",
+          "4. Health Education"
+        ]}
+        imageSrc1="/assets/6.jpg"
+        imageDesc1="a. Health and wellness facilities at KIU campus"
+        imageSrc2="/assets/3.jpg"
+        imageDesc2="b. Campus environment and wellness programs"
+      />  
+
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
+      </div>
+
+      <CampusCard
+        title="Health & Wellness"
+        description1="At KIU, we prioritize the health and well-being of our students.
+        Our campus offers various resources, including counseling services, fitness facilities,
+        and wellness programs designed to support student success."
+        description2="We believe that a healthy mind and body are essential for academic success.
+        Our comprehensive wellness approach ensures students thrive both academically and personally."
+        list={[
+          "1. Counseling Services",
+          "2. Fitness Facilities",
+          "3. Wellness Programs",
+          "4. Health Education"
+        ]}
+        imageSrc1="/assets/6.jpg"
+        imageDesc1="a. Health and wellness facilities at KIU campus"
+        imageSrc2="/assets/3.jpg"
+        imageDesc2="b. Campus environment and wellness programs"
+      />  
+
+      {/* Enhanced Separator */}
+      <div className="relative my-16">
+        <div className="border-t border-blue-200 absolute left-0 right-0"></div>
+      </div>
+
+      {/* Enhanced Video Tour Section */}
+      <div className="bg-gradient-to-b from-blue-50 to-white py-16 relative">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-6">
+            <div className="flex items-center justify-center mb-6">
+              <div className="w-12 h-1 bg-blue-600 mr-4"></div>
+              <h1 className="text-4xl font-bold text-blue-900">Virtual Campus Tour</h1>
+              <div className="w-12 h-1 bg-blue-600 ml-4"></div>
+            </div>
+            <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+              Take a virtual journey through our beautiful campus and discover the modern facilities,
+              vibrant community, and exceptional learning environment that makes KIU a world-class university.
             </p>
-            <figure className="md:w-2/5 w-full">
-              <img src="/assets/2.jpg" alt="Arts" className="w-full" />
-              <figcaption className="text-sm text-gray-600 mt-2">
-                Arts at KIU
-              </figcaption>
-            </figure>
           </div>
         </div>
       </div>
 
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-        <div className="absolute left-1/7 right-5/7 top-0 h-1.5 bg-[#337ab7]"></div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 py-8">
-        {/* Health & Wellness */}
-        <div className="mb-10">
-          <h1 className="text-3xl font-bold text-black">Health & Wellness</h1>
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-20">
-            <p className="text-lg leading-relaxed md:w-3/5">
-              At KIU, we prioritize the health and well-being of our students.
-              Our campus offers various resources, including counseling services.
-              We believe that a healthy mind and body are essential for academic success.
-            </p>
-            <figure className="md:w-2/5 w-full">
-              <img src="/assets/6.jpg" alt="Health & Wellness" className="w-full" />
-              <figcaption className="text-sm text-gray-600 mt-2">
-                Health & Wellness at KIU
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-
-      {/* Separator line */}
-      <div className="relative my-12">
-        <div className="border-t border-gray-300 absolute left-0 right-0"></div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 py-8 mb-20">
-        {/* Video Tour */}
-          <iframe src="https://www.youtube.com/embed/3TSlzCQJPGg" title="KIU Campus Video Tour - KIU კამპუსის ვიდეო ტური 2021" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-            className="w-full h-100 mt-10"
-          >
-          </iframe>
+      <div className="flex justify-center mb-16">
+        <iframe
+          className="w-full max-w-xs sm:max-w-4xl h-48 md:h-128 rounded-lg shadow-lg"
+          src="https://www.youtube.com/embed/3TSlzCQJPGg"
+          title="KIU Campus Video Tour"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+        ></iframe>
       </div>
     </div>
   );
