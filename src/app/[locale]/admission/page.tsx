@@ -1,6 +1,8 @@
 import { NavigationLinks, NavLink } from '@/components/shared/NavigationLinks'
 import React from 'react'
 import { sectionContent } from '../../../../content/admission';
+import Banner from '@/components/shared/Banner';
+import { getI18n } from '@/locales/server';
 
 const navigationLinks: NavLink[] = [
   { labelKey: 'admission_through_the_unified_national_examinations', href: '/admission?section=through-unified-national-exams' },
@@ -31,10 +33,12 @@ export default async function Page({
   const params = await searchParams;
   const section = params.section ?? "default";
   const content = sectionContent[section] ?? "Default admission page content.";
+  const t = await getI18n();
 
   return (
     <div>
-      <p className='mb-10 mx-20'>Admission Page</p>
+      <Banner imageSrc="/banner.png" title={t("admission")}/>
+      <div className='my-8'></div>
       <NavigationLinks links={navigationLinks} color="default" currentSection={section} defaultLabelKey="admission"/>
       <p className='mb-50 mt-10 md:mx-20 mx-10'>
         {content}

@@ -159,7 +159,7 @@ export default function Navbar() {
       </div>
 
       {/* Spacer to prevent content jump */}
-      <div className={`transition-all duration-300 ${isScrolled ? 'h-16' : 'h-0'}`}></div>
+      {/* <div className={`transition-all duration-300 ${isScrolled ? 'h-10' : 'h-0'}`}></div> */}
     </>
   );
 }

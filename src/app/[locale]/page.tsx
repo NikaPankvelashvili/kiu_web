@@ -1,15 +1,27 @@
+import { ImageCarousel } from '@/components/ImageCarousel';
 import { getI18n } from '@/locales/server';
-import { CiFaceSmile } from 'react-icons/ci';
 
 export default async function Home() {
   const t = await getI18n();
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-3xl font-bold underline flex">
-        <CiFaceSmile color="yellow" fontSize={70} />
-        {t('hello')}
-      </h1>
+    <div className="">
+      <ImageCarousel/>
+      <section className='max-w-4xl mx-auto p-4 text-center space-y-4 mb-10'>
+        <h1 className="text-3xl font-bold underline">
+          K I U
+        </h1>
+        <p className="text-kiuMainDark text-lg leading-7">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+          In dolorum ullam odit voluptate, corporis autem alias et 
+          maxime ratione. Officiis facilis est eos exercitationem non 
+          laudantium earum repellat recusandae neque.
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+          Quam iusto at ad consequatur eveniet ea, nisi iste aliquid 
+          tempora in, quas similique quia esse culpa voluptate mollitia 
+          neque dignissimos commodi?
+        </p>
+      </section>
     </div>
   );
 }
