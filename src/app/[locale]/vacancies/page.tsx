@@ -1,3 +1,4 @@
+// src/app/[locale]/vacancies/page.tsx
 "use client";
 
 import { allVacancies, Vacancy } from '@/data/vacancies';
@@ -6,7 +7,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import React, { useState, useEffect } from 'react';
 
-const MAIN_VACANCIES_BANNER_IMAGE_URL = "/images/city.jpg"; 
+const MAIN_VACANCIES_BANNER_IMAGE_URL = "/images/vacancies-main-banner.jpg"; 
 
 export default function VacanciesPage() {
   const params = useParams();
@@ -99,10 +100,34 @@ export default function VacanciesPage() {
                 <p className="text-gray-700 leading-relaxed mb-6">
                   {selectedVacancy.fullDescription}
                 </p>
+                {selectedVacancy.linkHref && (
+                  <p className="text-gray-700 leading-relaxed">
+                    For more details and application instructions, please visit the{" "}
+                    <a href={selectedVacancy.linkHref} target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:text-amber-800 hover:underline">
+                      external page here
+                    </a>.
+                  </p>
+                )}
               </div>
             </div>
 
             <div className="lg:col-span-1">
+              <h3 className="text-2xl font-semibold border-b pb-4 mb-6 text-emerald-700">
+                Other Vacancies
+              </h3>
+              <ul className="list-none p-0 space-y-4">
+                {otherVacancies.map((otherVacancy) => (
+                  <li key={otherVacancy.id}>
+                    <Link 
+                      href={`/${locale}/vacancies?id=${otherVacancy.id}`}
+                      className="text-amber-600 hover:text-amber-800 text-lg block"
+                    >
+                      {otherVacancy.title}
+                    </Link>
+                    <p className="text-gray-500 text-sm mt-1">{otherVacancy.date}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
