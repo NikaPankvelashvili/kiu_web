@@ -63,7 +63,7 @@ export default function Navbar() {
                 <Link href="#">{t('about')}</Link>
                 <Link href="#">{t('projects')}</Link>
                 <Link href="/news">{t('news')}</Link>
-                <Link href="#">{t('vacancies')}</Link>
+                <Link href="/vacancies">{t('vacancies')}</Link>
               </div>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function Navbar() {
               <Link href="#">{t('about')}</Link>
               <Link href="#">{t('projects')}</Link>
               <Link href="#">{t('news')}</Link>
-              <Link href="#">{t('vacancies')}</Link>
+              <Link href="/vacancies">{t('vacancies')}</Link>
             </div>
           </div>
         </div>
@@ -151,7 +151,7 @@ export default function Navbar() {
               <Link href="#">{t('about')}</Link>
               <Link href="#">{t('projects')}</Link>
               <Link href="#">{t('news')}</Link>
-              <Link href="#">{t('vacancies')}</Link>
+              <Link href="/vacancies">{t('vacancies')}</Link>
               <LanguageSelector />
             </div>
           </div>
