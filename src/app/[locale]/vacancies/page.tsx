@@ -180,21 +180,32 @@ export default function VacanciesPage() {
             </p>
           </div>
 
-          <h2 className="text-3xl font-semibold border-b pb-4 mb-6 text-emerald-700">
-            Closed Vacancies at KIU
-          </h2>
-          <ul className="list-none p-0 space-y-3">
-            {allVacancies.map((vacancy) => (
-              <li key={vacancy.id}>
-                <Link 
-                  href={`/${locale}/vacancies?id=${vacancy.id}`} 
-                  className="text-amber-600 hover:text-amber-800 text-lg block"
-                >
-                  {vacancy.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="mb-10">
+            <h2 className="text-3xl font-semibold border-b pb-4 mb-6 text-emerald-700">
+              Current Vacancy
+            </h2>
+            <p className="text-gray-700">
+              No current vacancies listed at this time. Please check back later.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-3xl font-semibold border-b pb-4 mb-6 text-emerald-700">
+              Closed Vacancies at KIU
+            </h2>
+            <ul className="list-none p-0 space-y-3">
+              {allVacancies.map((vacancy) => (
+                <li key={vacancy.id}>
+                  <Link 
+                    href={`/${locale}/vacancies?id=${vacancy.id}`} 
+                    className="text-amber-600 hover:text-amber-800 text-lg block"
+                  >
+                    {vacancy.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     );
