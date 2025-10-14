@@ -6,6 +6,7 @@ import { ReactNode } from 'react';
 import Navbar from '@/components/navbar/Navbar';
 import Footer from '@/components/footer/Footer';
 import { NewsProvider } from './context/NewsContext';
+import VacanciesPage from './vacancies/page';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -40,6 +41,7 @@ export default async function RootLayout({
             <main className="flex-1">
               {children}
             </main>
+            <VacanciesPage></VacanciesPage>
             <Footer />
           </NewsProvider>
         </body>
