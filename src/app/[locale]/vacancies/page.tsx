@@ -6,7 +6,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import React, { useState, useEffect } from 'react';
 
-const MAIN_VACANCIES_BANNER_IMAGE_URL = "/images/vacancies-main-banner.jpg"; 
+const MAIN_VACANCIES_BANNER_IMAGE_URL = "/images/city.jpg"; 
 
 export default function VacanciesPage() {
   const params = useParams();
@@ -63,6 +63,43 @@ export default function VacanciesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
+              <div className="mb-8">
+                <div className="flex justify-between items-center mb-4">
+                  <span className="bg-amber-500 text-white text-sm font-semibold px-4 py-2 rounded-full shadow-md uppercase tracking-wide">
+                    VACANCY
+                  </span>
+                  <a 
+                    href={facebookShareLink} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded flex items-center gap-2 hover:bg-blue-700 transition-colors"
+                  >
+                    Share
+                  </a>
+                </div>
+
+                {selectedVacancy.detailImageUrl && (
+                  <div className="w-full h-80 relative overflow-hidden rounded-lg shadow-md mb-6">
+                    <Image 
+                      src={selectedVacancy.detailImageUrl} 
+                      alt={selectedVacancy.title} 
+                      fill 
+                      style={{ objectFit: 'cover' }} 
+                      className="hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                )}
+
+                <h2 className="text-4xl font-bold text-emerald-700 mb-4">
+                  {selectedVacancy.title}
+                </h2>
+                <p className="text-gray-500 text-sm mb-6">
+                  {selectedVacancy.date}
+                </p>
+                <p className="text-gray-700 leading-relaxed mb-6">
+                  {selectedVacancy.fullDescription}
+                </p>
+              </div>
             </div>
 
             <div className="lg:col-span-1">
