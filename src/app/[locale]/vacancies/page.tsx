@@ -1,4 +1,3 @@
-// src/app/[locale]/vacancies/page.tsx
 "use client";
 
 import { allVacancies, Vacancy } from '@/data/vacancies';
@@ -161,6 +160,26 @@ export default function VacanciesPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16 bg-white shadow-lg rounded-lg -mt-10 relative z-10">
+
+          <div className="mb-10">
+            <h2 className="text-3xl font-semibold border-b pb-4 mb-6 text-emerald-700">
+              Expression of Interest
+            </h2>
+            <p className="mb-4 text-gray-700">
+              If you are interested to work with us you can see our vacancies or contact us at:{" "}
+              <a href="#" className="text-amber-600 hover:text-amber-800 hover:underline">
+                admin@kiu.edu.ge
+              </a>
+            </p>
+            <p className="text-gray-700">
+              We are seeking expressions of interest (EoI) from the future academic personnel and teaching assistants to be involved in the teaching and research activities at Kutaisi International University (KIU). For detailed information and to fill out an expression of interest form, please read the guidelines{" "}
+              <a href="#" className="text-amber-600 hover:text-amber-800 hover:underline">
+                here
+              </a>
+              .
+            </p>
+          </div>
+
           <h2 className="text-3xl font-semibold border-b pb-4 mb-6 text-emerald-700">
             Closed Vacancies at KIU
           </h2>
