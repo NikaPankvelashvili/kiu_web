@@ -97,6 +97,9 @@ export default function Footer() {
                 NCEQE
               </a>
             </li>
+            <li>
+              <a href="/faq_page">FAQ</a>
+            </li>
           </ul>
         </div>
 
