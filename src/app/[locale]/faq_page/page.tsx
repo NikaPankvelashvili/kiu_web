@@ -95,6 +95,20 @@ export default function FAQPage() {
           </div>
         </div>
       </section>
+      <div className="container mx-auto px-4 py-12 max-w-4xl">
+        {faqCategories.map((category) => (
+          <div key={category.id} className="mb-12">
+            <h2 className="text-3xl font-bold text-green-700 text-center mb-8 mt-4">
+              {category.title}
+            </h2>
+            <div className="border-t border-gray-300">
+              {category.faqs.map((faq) => (
+                <FAQItem key={faq.id} item={faq} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
     </>
   );
 }
