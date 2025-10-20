@@ -48,7 +48,7 @@ export default function Navbar() {
                   </div>
                 </div>
                 <Link href="/admission">{t('admission')}</Link>
-                <Link href="#">{t('students')}</Link>
+                <Link href="/students">{t('students')}</Link>
                 <Link href="/campus">{t('campus')}</Link>
               </div>
             </div>
@@ -61,7 +61,7 @@ export default function Navbar() {
 
               <div className="hidden md:flex gap-6 py-2 text-kiuMainDark font-medium whitespace-nowrap">
                 <Link href="#">{t('about')}</Link>
-                <Link href="#">{t('projects')}</Link>
+                <Link href="/projects">{t('projects')}</Link>
                 <Link href="/news">{t('news')}</Link>
                 <Link href="/vacancies">{t('vacancies')}</Link>
               </div>
@@ -110,12 +110,12 @@ export default function Navbar() {
               </div>
             </div>
             <Link href="/admission">{t('admission')}</Link>
-            <Link href="#">{t('students')}</Link>
-            <Link href="#">{t('campus')}</Link>
+            <Link href="/students">{t('students')}</Link>
+            <Link href="/campus">{t('campus')}</Link>
             <div className="border-t pt-3 flex flex-col gap-3 text-sm">
               <Link href="#">{t('about')}</Link>
-              <Link href="#">{t('projects')}</Link>
-              <Link href="#">{t('news')}</Link>
+              <Link href="/projects">{t('projects')}</Link>
+              <Link href="/news">{t('news')}</Link>
               <Link href="/vacancies">{t('vacancies')}</Link>
             </div>
           </div>
@@ -143,14 +143,14 @@ export default function Navbar() {
                 </div>
               </div>
               <Link href="/admission">{t('admission')}</Link>
-              <Link href="#">{t('students')}</Link>
-              <Link href="#">{t('campus')}</Link>
+              <Link href="/students">{t('students')}</Link>
+              <Link href="/campus">{t('campus')}</Link>
             </div>
 
             <div className="flex items-center gap-6 text-kiuMainDark font-medium whitespace-nowrap">
               <Link href="#">{t('about')}</Link>
-              <Link href="#">{t('projects')}</Link>
-              <Link href="#">{t('news')}</Link>
+              <Link href="/projects">{t('projects')}</Link>
+              <Link href="/news">{t('news')}</Link>
               <Link href="/vacancies">{t('vacancies')}</Link>
               <LanguageSelector />
             </div>

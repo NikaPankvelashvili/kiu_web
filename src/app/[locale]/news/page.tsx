@@ -5,7 +5,7 @@ import { useNews } from "../context/NewsContext";
 
 export default function NewsPage() {
 
-  const newsData = useNews();
+  const { newsData } = useNews();
 
   return (
     <div className="bg-white">

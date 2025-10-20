@@ -6,7 +6,16 @@ export default function CampusPage() {
     <div className="relative bg-white">
 
       {/* Hero Section */}
-      <Banner imageSrc="/assets/3.jpg" title="Campus" subtitle="life at georgia's most innovative university"/>
+      <Banner 
+        imageSrc="/assets/3.jpg" 
+        title="CAMPUS" 
+        subtitle="life at georgia's most innovative university"
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Campus", current: true }
+        ]}
+        locale="en"
+      />
       
       {/* Enhanced Introduction Section */}
       <div className="bg-gradient-to-b from-blue-50 to-white py-16">
@@ -77,7 +86,7 @@ export default function CampusPage() {
       </div>
 
       <CampusCard
-        title="Health & Wellness"
+        title="Sports & Athletics"
         description1="At KIU, we prioritize the health and well-being of our students.
         Our campus offers various resources, including counseling services, fitness facilities,
         and wellness programs designed to support student success."
@@ -89,9 +98,9 @@ export default function CampusPage() {
           "3. Wellness Programs",
           "4. Health Education"
         ]}
-        imageSrc1="/assets/6.jpg"
+        imageSrc1="/assets/4.jpg"
         imageDesc1="a. Health and wellness facilities at KIU campus"
-        imageSrc2="/assets/3.jpg"
+        imageSrc2="/assets/2.jpg"
         imageDesc2="b. Campus environment and wellness programs"
       />  
 
@@ -101,7 +110,7 @@ export default function CampusPage() {
       </div>
 
       <CampusCard
-        title="Health & Wellness"
+        title="Clubs & Competitions"
         description1="At KIU, we prioritize the health and well-being of our students.
         Our campus offers various resources, including counseling services, fitness facilities,
         and wellness programs designed to support student success."
@@ -113,9 +122,9 @@ export default function CampusPage() {
           "3. Wellness Programs",
           "4. Health Education"
         ]}
-        imageSrc1="/assets/6.jpg"
+        imageSrc1="/assets/2.jpg"
         imageDesc1="a. Health and wellness facilities at KIU campus"
-        imageSrc2="/assets/3.jpg"
+        imageSrc2="/assets/1.jpg"
         imageDesc2="b. Campus environment and wellness programs"
       />  
 
@@ -177,9 +186,7 @@ export default function CampusPage() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-6">
             <div className="flex items-center justify-center mb-6">
-              <div className="w-12 h-1 bg-blue-600 mr-4"></div>
               <h1 className="text-4xl font-bold text-blue-900">Virtual Campus Tour</h1>
-              <div className="w-12 h-1 bg-blue-600 ml-4"></div>
             </div>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
               Take a virtual journey through our beautiful campus and discover the modern facilities,

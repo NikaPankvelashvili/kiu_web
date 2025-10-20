@@ -9,6 +9,20 @@ export interface NewsItem {
   excerpt: string;
 }
 
+export interface Student {
+  id: string;
+  name: string;
+  image: string;
+  age: number;
+  major: string;
+  story: string;
+}
+
+interface NewsContextType {
+  newsData: NewsItem[];
+  studentData: Student[];
+}
+
 const newsData: NewsItem[] = [
   {
     id: "1",
@@ -48,11 +62,48 @@ const newsData: NewsItem[] = [
   },
 ];
 
-const NewsContext = createContext<NewsItem[]>([]);
+const studentData: Student[] = [
+  {
+    id: "1",
+    name: "John Doe",
+    image: "/assets/students/student1.jpg",
+    age: 21,
+    major: "Computer Science",
+    story: "John's inspiring journey from a struggling high school student to a top computer science graduate showcases his determination and passion for technology."
+  },
+  {
+    id: "2",
+    name: "Jane Smith",
+    image: "/assets/students/student2.jpg",
+    age: 22,
+    major: "Mathematics",
+    story: "Jane's journey from a small town to excelling in mathematics at university is truly inspiring. She overcame numerous challenges and is now on track to graduate with honors."
+  },
+  {
+    id: "3",
+    name: "Alice Johnson",
+    image: "/assets/students/student3.jpg",
+    age: 23,
+    major: "Physics",
+    story: "Alice discovered her passion for physics during her first year at university. She has since been involved in groundbreaking research and is a role model for aspiring scientists."
+  },
+  { id: "4",
+    name: "Bob Brown",
+    image: "/assets/students/student4.jpg",
+    age: 20,
+    major: "Chemistry",
+    story: "Bob's passion for chemistry was ignited in high school. He is now conducting research on sustainable energy solutions."
+  },
+];
+
+const NewsContext = createContext<NewsContextType>({
+  newsData: [],
+  studentData: [],
+});
 
 export function NewsProvider({ children }: { children: ReactNode }) {
   return (
-    <NewsContext.Provider value={newsData}>
+    <NewsContext.Provider value={{ newsData, studentData }}>
       {children}
     </NewsContext.Provider>
   );

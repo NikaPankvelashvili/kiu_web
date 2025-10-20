@@ -21,7 +21,6 @@ export default function CampusCard({
         <div className="max-w-6xl mx-auto px-6 py-8">
         <div className="mb-16">
           <div className="flex items-center mb-8">
-            <div className="w-12 h-1 bg-blue-600 mr-4"></div>
             <h1 className="text-4xl font-bold text-blue-900">{title}</h1>
           </div>
           <div className="p-8">

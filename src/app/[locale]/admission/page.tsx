@@ -37,7 +37,16 @@ export default async function Page({
 
   return (
     <div>
-      <Banner imageSrc="/banner.png" title={t("admission")}/>
+      <Banner 
+        imageSrc="/banner.png" 
+        title={t("admission")} 
+        subtitle="your journey to academic excellence starts here"
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Admission", current: true }
+        ]}
+        locale="en"
+      />
       <div className='my-8'></div>
       <NavigationLinks links={navigationLinks} color="default" currentSection={section} defaultLabelKey="admission"/>
       <p className='mb-50 mt-10 md:mx-20 mx-10'>
