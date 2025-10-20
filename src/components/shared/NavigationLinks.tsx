@@ -1,9 +1,10 @@
 'use client';
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useI18n } from '@/locales/client';
 import { RiArrowDropDownLine } from 'react-icons/ri';
+import useOutsideClick from '@/hooks/useOutsideClick';
 
 export interface NavLink {
   labelKey: string;
@@ -24,6 +25,15 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+
+  const mobileRef = useRef<HTMLDivElement>(null);
+  const mobileButtonRef = useRef<HTMLDivElement>(null);
+
+  useOutsideClick(mobileRef, (event) => {
+    if (mobileButtonRef.current?.contains(event.target as Node)) return;
+    setMobileMenuOpen(false);
+    setActiveDropdown(null);
+  }, mobileMenuOpen);
 
   const colorClasses = {
     default: {
@@ -143,7 +153,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
         ))}
       </div>
       {/* Mobile dropdown button */}
-      <div className="lg:hidden flex items-center justify-between py-4" 
+      <div ref={mobileButtonRef} className="lg:hidden flex items-center justify-between py-4" 
         onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
       >
         <span className={`${colors.text} font-semibold text-lg`}>
@@ -158,7 +168,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
       </div>
       {/* Mobile Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden absolute left-0 right-0 bg-white border-b border-gray-200 shadow-lg z-40">
+        <div ref={mobileRef} className="lg:hidden absolute left-0 right-0 bg-white border-b border-gray-200 shadow-lg z-40">
           {links.map((link) => (
             <div key={link.labelKey} className="relative sm:px-2 px-0">
               {link.href ? (

@@ -6,6 +6,7 @@ import { ReactNode } from 'react';
 import Navbar from '@/components/navbar/Navbar';
 import Footer from '@/components/footer/Footer';
 import { NewsProvider } from './context/NewsContext';
+import ChatbotWidget from '@/components/chatbot/ChatbotWidget';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -42,6 +43,7 @@ export default async function RootLayout({
             </main>
             <Footer />
           </NewsProvider>
+          <ChatbotWidget locale={locale}/>
         </body>
       </I18nProviderClient>
     </html>
