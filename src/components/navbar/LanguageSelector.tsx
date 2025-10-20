@@ -1,14 +1,18 @@
 "use client";
 
 import { useChangeLocale, useCurrentLocale } from "@/locales/client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { RiArrowDropDownLine } from "react-icons/ri";
+import useOutsideClick from "@/hooks/useOutsideClick";
 
 export default function LanguageSelector() {
   const currentLocale = useCurrentLocale();
   const changeLocale = useChangeLocale();
   const [lang, setLang] = useState<"ENG" | "GEO">("ENG");
   const [open, setOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useOutsideClick(dropdownRef, () => setOpen(false), open);
 
   useEffect(() => {
     setLang(currentLocale === "en" ? "ENG" : "GEO");
@@ -25,7 +29,7 @@ export default function LanguageSelector() {
   const otherLang = lang === "ENG" ? "GEO" : "ENG";
 
   return (
-    <div className="relative inline-block text-left">
+    <div ref={dropdownRef} className="relative inline-block text-left">
       <div
         onClick={toggleOpen}
         className={`flex items-center text-kiuMainDark font-semibold cursor-pointer select-none px-2 py-1 border border-gray-300 rounded ${
