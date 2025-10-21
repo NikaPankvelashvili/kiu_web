@@ -1,17 +1,38 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Search from "./Search";
 import LanguageSelector from "./LanguageSelector";
 import { RiArrowDropDownLine } from "react-icons/ri";
 import { useI18n } from "@/locales/client";
 import Logo from "./Logo";
+import useOutsideClick from "@/hooks/useOutsideClick";
+import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isProgramsOpen, setIsProgramsOpen] = useState(false);
-  const t = useI18n()  
+  const t = useI18n()
+
+
+  const pathname = usePathname();
+
+  useEffect(() => {
+    setIsOpen(false);
+  }, [pathname]);
+
+  const mobileRef = useRef<HTMLDivElement>(null);
+  const programsRef = useRef<HTMLDivElement>(null);
+
+  useOutsideClick(programsRef, () => setIsProgramsOpen(false), isProgramsOpen);
+
+  const mobileButtonRef = useRef<HTMLButtonElement>(null);
+
+  useOutsideClick(mobileRef, (event) => {
+    if (mobileButtonRef.current?.contains(event.target as Node)) return;
+    setIsOpen(false);
+  }, isOpen);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -76,19 +97,19 @@ export default function Navbar() {
           <div className="flex items-center gap-6">
             <Search />
             <LanguageSelector />
-            <button className="text-blue" onClick={() => setIsOpen(!isOpen)}>
+            <button ref={mobileButtonRef} className="text-blue" onClick={() => setIsOpen(!isOpen)}>
               <img src="/assets/menu.svg" alt="Menu" className="w-10" />
             </button>
           </div>
         </div>
 
-        <div
+        <div ref={mobileRef}
           className={`md:hidden absolute top-full left-0 w-full bg-white shadow-md overflow-hidden transition-[max-height] duration-300 ease-in-out z-50 ${
             isOpen ? "max-h-screen" : "max-h-0"
           }`}
         >
           <div className="flex flex-col gap-4 py-4 px-6 text-kiuMainDark font-medium">
-            <div>
+            <div ref={programsRef}>
               <button 
                 className="flex items-center justify-between w-full text-left"
                 onClick={() => setIsProgramsOpen(!isProgramsOpen)}
