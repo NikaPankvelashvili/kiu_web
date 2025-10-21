@@ -7,9 +7,9 @@ interface NewsDetailProps {
   params: { id: string };
 }
 
-export default function NewsDetail({ params }: NewsDetailProps) {
+export default function NewsDetail() {
 
-  const newsData = useNews();
+  const { newsData } = useNews();
 
   const { id } = useParams();
 

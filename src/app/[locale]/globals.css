@@ -15,6 +15,7 @@
   --color-kiuMainDark: var(--kiuMainDark);
   --color-kiuGreenLight: var(--kiuGreenLight);
   --color-kiuGreenDark: var(--kiuGreenDark);
+  --color-kiuFooter: var(--kiuFooter);
 }
 
 @media (prefers-color-scheme: dark) {

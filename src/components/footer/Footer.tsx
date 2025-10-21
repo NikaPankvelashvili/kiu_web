@@ -9,7 +9,7 @@ export default function Footer() {
   const t = useI18n();
 
   return (
-    <footer className="bg-slate-800 text-white py-6 px-6">
+    <footer className="bg-kiuFooter text-white py-6 px-6">
       {/* Top Section - Connect With Us */}
       <div className="flex items-center gap-4 mb-6">
         <span>{t("connectWithUs")}</span>
