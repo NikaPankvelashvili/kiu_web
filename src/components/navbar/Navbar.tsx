@@ -81,7 +81,7 @@ export default function Navbar() {
               </div>
 
               <div className="hidden md:flex gap-6 py-2 text-kiuMainDark font-medium whitespace-nowrap">
-                <Link href="#">{t('about')}</Link>
+                <Link href="/about">{t('about')}</Link>
                 <Link href="/projects">{t('projects')}</Link>
                 <Link href="/news">{t('news')}</Link>
                 <Link href="/vacancies">{t('vacancies')}</Link>
@@ -134,7 +134,7 @@ export default function Navbar() {
             <Link href="/students">{t('students')}</Link>
             <Link href="/campus">{t('campus')}</Link>
             <div className="border-t pt-3 flex flex-col gap-3 text-sm">
-              <Link href="#">{t('about')}</Link>
+              <Link href="/about">{t('about')}</Link>
               <Link href="/projects">{t('projects')}</Link>
               <Link href="/news">{t('news')}</Link>
               <Link href="/vacancies">{t('vacancies')}</Link>
@@ -169,7 +169,7 @@ export default function Navbar() {
             </div>
 
             <div className="flex items-center gap-6 text-kiuMainDark font-medium whitespace-nowrap">
-              <Link href="#">{t('about')}</Link>
+              <Link href="/about">{t('about')}</Link>
               <Link href="/projects">{t('projects')}</Link>
               <Link href="/news">{t('news')}</Link>
               <Link href="/vacancies">{t('vacancies')}</Link>

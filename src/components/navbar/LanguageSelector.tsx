@@ -32,16 +32,14 @@ export default function LanguageSelector() {
     <div ref={dropdownRef} className="relative inline-block text-left">
       <div
         onClick={toggleOpen}
-        className={`flex items-center text-kiuMainDark font-semibold cursor-pointer select-none px-2 py-1 border border-gray-300 rounded ${
-          open ? "rounded-b-none" : ""
-        }`}
+        className={`flex items-center text-kiuMainDark font-semibold cursor-pointer select-none px-2 py-1 `}
       >
         <span>{lang}</span>
         <RiArrowDropDownLine size={24} className="ml-0.5" />
       </div>
 
       {open && (
-        <div className="absolute left-0 w-full bg-white border border-gray-300 border-t-0 rounded-b shadow-md z-10">
+        <div className="absolute left-0 w-full bg-white shadow-md z-10">
           <div
             onClick={() => selectLang(otherLang)}
             className="px-3 py-2 cursor-pointer hover:bg-gray-100"
