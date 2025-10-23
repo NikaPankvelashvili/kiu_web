@@ -1,6 +1,7 @@
 import SmallNewsCard from '@/components/cards/SmallNewsCard';
 import { ImageCarousel } from '@/components/ImageCarousel';
 import { getI18n } from '@/locales/server';
+import Link from 'next/link';
 
 export default async function Home() {
   const t = await getI18n();
@@ -23,22 +24,53 @@ export default async function Home() {
           neque dignissimos commodi?
         </p>
       </section>
-      <div className="flex justify-center gap-6 flex-wrap py-10 bg-gray-50">
-        <SmallNewsCard
-          imgSrc="/assets/1.jpg"
-          title="Exciting News 1"
-          description="This is a brief description of the first news item."
-        />
-        <SmallNewsCard
-          imgSrc="/assets/2.jpg"
-          title="Exciting News 2" 
-          description="This is a brief description of the second news item."
-        />
-        <SmallNewsCard
-          imgSrc="/assets/3.jpg"
-          title="Exciting News 3"
-          description="This is a brief description of the third news item."
-        />
+      
+      <div className="max-w-7xl mx-auto px-4 py-10">
+        {/* News Section Header */}
+        <div className="flex items-center justify-between mb-8">
+          <h2 className="text-3xl font-bold text-kiuMainDark">Latest News</h2>
+          <Link 
+            href="/news?page=1"
+            className="group flex items-center gap-2 text-kiuMainDark font-medium hover:gap-3 transition-all duration-300"
+          >
+            <span>See All News</span>
+            <svg 
+              className="w-5 h-5 transition-transform group-hover:translate-x-1" 
+              fill="none" 
+              stroke="currentColor" 
+              viewBox="0 0 24 24"
+            >
+              <path 
+                strokeLinecap="round" 
+                strokeLinejoin="round" 
+                strokeWidth={2} 
+                d="M17 8l4 4m0 0l-4 4m4-4H3" 
+              />
+            </svg>
+          </Link>
+        </div>
+
+        {/* News Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <SmallNewsCard
+            imgSrc="/assets/1.jpg"
+            title="Exciting News 1"
+            description="This is a brief description of the first news item."
+            id="1"
+          />
+          <SmallNewsCard
+            imgSrc="/assets/2.jpg"
+            title="Exciting News 2" 
+            description="This is a brief description of the second news item."
+            id="2"
+          />
+          <SmallNewsCard
+            imgSrc="/assets/3.jpg"
+            title="Exciting News 3"
+            description="This is a brief description of the third news item."
+            id="3"
+          />
+        </div>
       </div>
     </div>
   );

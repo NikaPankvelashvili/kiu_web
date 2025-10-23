@@ -3,6 +3,7 @@
 import { useState } from "react";
 import ProjectCard from "@/components/cards/ProjectCard";
 import Banner from "@/components/shared/Banner";
+import { IoSearchSharp } from "react-icons/io5";
 
 // Mock data for projects
 const projectsData = [
@@ -185,30 +186,12 @@ export default function ProjectsPage() {
         </div>
 
         {filteredProjects.length === 0 && (
-          <div className="text-center py-12">
-            <div className="text-6xl mb-4">🔍</div>
+          <div className="flex flex-col items-center justify-center py-12">
+            <IoSearchSharp className="text-6xl mb-4" />
             <h3 className="text-xl font-semibold text-gray-700 mb-2">No Projects Found</h3>
             <p className="text-gray-500">Try adjusting your filters to see more projects.</p>
           </div>
         )}
-      </div>
-
-      {/* Call to Action Section */}
-      <div className="bg-gradient-to-r from-kiuMainDark to-kiuMainLight py-16">
-        <div className="max-w-4xl mx-auto px-6 text-center text-white">
-          <h2 className="text-3xl font-bold mb-4">Have a Project Idea?</h2>
-          <p className="text-xl mb-8 opacity-90">
-            Join our community of innovators and bring your ideas to life with KIU's resources and mentorship.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-kiuMainDark px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300">
-              Submit Project Proposal
-            </button>
-            <button className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-kiuMainDark transition-colors duration-300">
-              Join Existing Project
-            </button>
-          </div>
-        </div>
       </div>
     </div>
   );

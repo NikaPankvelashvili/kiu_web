@@ -14,7 +14,7 @@ export default function StudentSuccessCard({
     story: string;
 }) {
   return (
-    <div className="flex flex-col sm:flex-row items-center bg-white dark:bg-gray-900 rounded-2xl shadow-lg p-6 gap-6 hover:shadow-xl transition-shadow duration-300">
+    <div className="flex flex-col sm:flex-row items-center p-6 gap-6">
       {/* Left: Circular Image */}
       <div className="relative w-40 h-40 flex-shrink-0">
         <div className="absolute inset-0 rounded-full p-[3px]">
@@ -32,10 +32,10 @@ export default function StudentSuccessCard({
 
       {/* Right: Text Section */}
       <div className="flex flex-col text-center sm:text-left">
-        <h2 className="text-2xl font-semibold text-gray-900 dark:text-white">
+        <h2 className="text-2xl font-semibold text-gray-900">
           {name}
         </h2>
-        <p className="mt-3 text-gray-600 dark:text-gray-300 leading-relaxed max-w-md">
+        <p className="mt-3 text-bg-kiuMainDark leading-relaxed max-w-md">
           {story}
         </p>
         <Link href={`/students/${id}`} className="mt-4 self-center sm:self-start">

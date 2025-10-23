@@ -3,10 +3,6 @@
 import { useParams } from "next/navigation";
 import { useNews } from "../../context/NewsContext";
 
-interface NewsDetailProps {
-  params: { id: string };
-}
-
 export default function NewsDetail() {
 
   const { newsData } = useNews();
