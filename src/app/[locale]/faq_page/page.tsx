@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import FAQItem from '@/components/faq/FAQItem';
-import { FAQCategoryType } from '@/FAQ_data/faq';
+import { FAQCategoryType } from '@/data/faq';
 
 export const metadata: Metadata = {
   title: 'University - Frequently Asked Questions',

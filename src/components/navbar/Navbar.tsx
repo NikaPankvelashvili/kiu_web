@@ -62,10 +62,10 @@ export default function Navbar() {
                     <RiArrowDropDownLine className="inline w-6 h-6" />
                   </button>
                   <div className="absolute top-full left-0 mt-2 bg-white shadow-lg min-w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                    <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
-                    <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('masters')}</Link>
-                    <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
-                    <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
+                    <Link href="/programs/bachelors" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
+                    <Link href="/programs/masters" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('masters')}</Link>
+                    <Link href="/programs/doctoral" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
+                    <Link href="/programs/single-cycle" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
                   </div>
                 </div>
                 <Link href="/admission">{t('admission')}</Link>
@@ -123,10 +123,10 @@ export default function Navbar() {
                 isProgramsOpen ? 'max-h-48' : 'max-h-0'
               }`}>
                 <div className="pl-4 pt-2 flex flex-col gap-2 text-sm">
-                  <Link href="#" className="py-1">{t('bachelors')}</Link>
-                  <Link href="#" className="py-1">{t('masters')}</Link>
-                  <Link href="#" className="py-1">{t('doctorate')}</Link>
-                  <Link href="#" className="py-1">{t('singleCycle')}</Link>
+                  <Link href="/programs/bachelors" className="py-1">{t('bachelors')}</Link>
+                  <Link href="/programs/masters" className="py-1">{t('masters')}</Link>
+                  <Link href="/programs/doctoral" className="py-1">{t('doctorate')}</Link>
+                  <Link href="/programs/single-cycle" className="py-1">{t('singleCycle')}</Link>
                 </div>
               </div>
             </div>
@@ -157,10 +157,10 @@ export default function Navbar() {
                   <RiArrowDropDownLine className="inline w-6 h-6" />
                 </button>
                 <div className="absolute top-full left-0 mt-2 bg-white shadow-lg min-w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('masters')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
-                  <Link href="#" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
+                  <Link href="/programs/bachelors" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('bachelors')}</Link>
+                  <Link href="/programs/masters" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('masters')}</Link>
+                  <Link href="/programs/doctoral" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('doctorate')}</Link>
+                  <Link href="/programs/single-cycle" className="block px-4 py-2 text-sm text-kiuMainLight hover:bg-gray-100 transition-colors">{t('singleCycle')}</Link>
                 </div>
               </div>
               <Link href="/admission">{t('admission')}</Link>

@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { FAQItemType } from "@/FAQ_data/faq";
+import { FAQItemType } from "@/data/faq";
 
 type FAQItemProps = {
   item: FAQItemType;
