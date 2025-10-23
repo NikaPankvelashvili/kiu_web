@@ -9,19 +9,28 @@ export default function StudentDetailsPage() {
     const student = studentData.find((s) => s.id === id);
 
     return (
-        <div className="container mx-auto px-4 py-8">
+        <div className="container mx-auto px-4 py-8 max-w-4xl">
             {student ? (
-                <div className="space-y-4">
-                    <h2 className="text-2xl font-bold">{student.name}</h2>
-                    <img src={student.image} alt={student.name} className="h-100 w-auto" />
-                    <div className="flex gap-4">
-                        <p>Age: {student.age}</p>
-                        <p>Major: {student.major}</p>
-                    </div>
-                    <p>{student.story}</p>
+                <div className="text-gray-800 leading-relaxed font-sans">
+                    <img
+                        src={student.image}
+                        alt={student.name}
+                        className="float-left mr-6 mb-4 w-full md:w-80 h-auto object-cover rounded-lg shadow-md"
+                    />
+                    <p className="text-xl font-semibold mb-4 text-kiuMainDark">
+                        The inspiring journey of {student.name}, a dedicated graduate from Kutaisi International University.
+                    </p>
+                    <p className="text-lg text-gray-700 mb-4">
+                        At {student.age} years old, {student.name} successfully completed a program in {student.major} at KIU. Their academic path was marked by dedication and a passion for their chosen field, leading to remarkable achievements.
+                    </p>
+                    <p className="text-lg text-gray-700 mb-4">
+                        {student.story}
+                    </p>
+                    <div className="clear-both"></div>
+
                 </div>
             ) : (
-                <p>Student not found</p>
+                <p className="text-center text-gray-600 text-lg">Student not found</p>
             )}
         </div>
     );
