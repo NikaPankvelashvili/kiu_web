@@ -1,5 +1,6 @@
 import SmallNewsCard from '@/components/cards/SmallNewsCard';
 import { ImageCarousel } from '@/components/ImageCarousel';
+import ProgramsSection from '@/components/programs/ProgramsSection';
 import { getI18n } from '@/locales/server';
 import Link from 'next/link';
 

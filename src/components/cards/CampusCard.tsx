@@ -21,7 +21,7 @@ export default function CampusCard({
         <div className="max-w-6xl mx-auto px-6 py-8">
         <div className="mb-16">
           <div className="flex items-center mb-8">
-            <h1 className="text-4xl font-bold text-blue-900">{title}</h1>
+            <h1 className="text-4xl font-bold text-kiuMainDark">{title}</h1>
           </div>
           <div className="p-8">
             <div className="flex flex-col md:flex-row gap-8 items-start">
@@ -34,7 +34,7 @@ export default function CampusCard({
                     {description2}
                 </p>
                 <div className="bg-blue-50 rounded-lg p-4">
-                  <h3 className="text-lg font-semibold text-blue-900 mb-3">{title}:</h3>
+                  <h3 className="text-lg font-semibold text-kiuMainDark mb-3">{title}:</h3>
                   <ul className="space-y-1 text-sm">
                     {list.map((item, index) => (
                       <li key={index}>{item}</li>

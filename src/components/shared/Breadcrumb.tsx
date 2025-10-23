@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Link from "next/link";
+import { FaArrowRight } from "react-icons/fa6";
 
 interface BreadcrumbItem {
   label: string;
@@ -20,7 +21,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({ items, locale }) => {
         {items.map((item, index) => (
           <li key={index} className="flex items-center">
             {index > 0 && (
-              <span className="mx-2 text-white/90">&gt;</span>
+              <span className="mx-2 text-white/90"><FaArrowRight></FaArrowRight></span>
             )}
             {item.href ? (
               <Link 

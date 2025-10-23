@@ -1,5 +1,8 @@
 "use client";
 
+import Link from 'next/link';
+import { useParams } from 'next/navigation';
+
 interface ProjectCardProps {
   id: string;
   title: string;
@@ -23,7 +26,10 @@ export default function ProjectCard({
   teamSize,
   duration
 }: ProjectCardProps) {
-  
+
+  const params = useParams();
+  const locale = params.locale;
+
   const getStatusColor = (status: string) => {
     switch (status) {
       case 'completed':
@@ -57,8 +63,8 @@ export default function ProjectCard({
   return (
     <div className={`bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1`}>
       <div className="relative overflow-hidden rounded-t-xl">
-        <img 
-          src={image} 
+        <img
+          src={image}
           alt={title}
           className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
         />
@@ -73,7 +79,7 @@ export default function ProjectCard({
           </span>
         </div>
       </div>
-      
+
       <div className="p-6">
         <h3 className="text-xl font-bold text-gray-900 mb-2 line-clamp-2">
           {title}
@@ -81,11 +87,11 @@ export default function ProjectCard({
         <p className="text-gray-600 text-sm mb-4 line-clamp-3">
           {description}
         </p>
-        
+
         {/* Technologies */}
         <div className="flex flex-wrap gap-2 mb-4">
           {technologies.slice(0, 3).map((tech, index) => (
-            <span 
+            <span
               key={index}
               className="bg-gray-100 text-gray-700 px-2 py-1 rounded-md text-xs font-medium"
             >
@@ -98,7 +104,7 @@ export default function ProjectCard({
             </span>
           )}
         </div>
-        
+
         {/* Project Info */}
         <div className="flex justify-between items-center text-xs text-gray-500 mb-4">
           <span className="flex items-center gap-1">
@@ -114,11 +120,13 @@ export default function ProjectCard({
             {duration}
           </span>
         </div>
-        
-        {/* View Details Button */}
-        <button className="w-full bg-kiuMainDark text-white py-2 px-4 rounded-lg hover:bg-kiuMainLight transition-colors duration-300 font-medium">
-          View Details
-        </button>
+
+         {/* View Details Button */}
+        <Link href={`/${locale}/projects/${id}`} passHref>
+          <button className="w-full bg-kiuMainDark text-white py-2 px-4 rounded-lg hover:bg-kiuMainLight transition-colors duration-300 font-medium">
+            View Details
+          </button>
+        </Link>
       </div>
     </div>
   );

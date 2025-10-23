@@ -15,7 +15,7 @@ export interface NavLink {
 interface NavigationProps {
   links: NavLink[];
   onLinkClick?: (href: string) => void;
-  color?: 'default' | 'green';
+  color?: 'default' | 'cs' | 'mgmt' | 'math' | 'design' | 'law' | 'psy' | 'mathApplications';
   currentSection: string;
   defaultLabelKey?: string;
 }
@@ -43,12 +43,54 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
       hover: 'hover:text-kiuMainLight transition-colors duration-200',
       mobileHover: 'hover:text-kiuMainLight transition-colors duration-200',
     },
-    green: {
-      color: 'text-kiuGreenDark',
-      active: 'bg-kiuGreenDark text-white',
-      text: 'text-kiuGreenDark',
-      hover: 'hover:text-kiuGreenLight transition-colors duration-200',
-      mobileHover: 'hover:text-kiugreenlight transition-colors duration-200',
+    cs: {
+      color: 'kiuCS',
+      active: 'bg-kiuCS text-white',
+      text: 'text-kiuCS',
+      hover: 'hover:text-kiuCS/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuCS/80 transition-colors duration-200',
+    },
+    mgmt: {
+      color: 'kiuMGMT',
+      active: 'bg-kiuMGMT text-white',
+      text: 'text-kiuMGMT',
+      hover: 'hover:text-kiuMGMT/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuMGMT/80 transition-colors duration-200',
+    },
+    math: {
+      color: 'kiuMATH',
+      active: 'bg-kiuMATH text-white',
+      text: 'text-kiuMATH',
+      hover: 'hover:text-kiuMATH/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuMATH/80 transition-colors duration-200',
+    },
+    design: {
+      color: 'kiuDESIGN',
+      active: 'bg-kiuDESIGN text-white',
+      text: 'text-kiuDESIGN',
+      hover: 'hover:text-kiuDESIGN/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuDESIGN/80 transition-colors duration-200',
+    },
+    law: {
+      color: 'kiuLAW',
+      active: 'bg-kiuLAW text-white',
+      text: 'text-kiuLAW',
+      hover: 'hover:text-kiuLAW/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuLAW/80 transition-colors duration-200',
+    },
+    psy: {
+      color: 'kiuPSY',
+      active: 'bg-kiuPSY text-white',
+      text: 'text-kiuPSY',
+      hover: 'hover:text-kiuPSY/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuPSY/80 transition-colors duration-200',
+    },
+    mathApplications: {
+      color: 'kiuMATHAPPLICATIONS',
+      active: 'bg-kiuMATHAPPLICATIONS text-white',
+      text: 'text-kiuMATHAPPLICATIONS',
+      hover: 'hover:text-kiuMATHAPPLICATIONS/80 transition-colors duration-200',
+      mobileHover: 'hover:text-kiuMATHAPPLICATIONS/80 transition-colors duration-200',
     },
   };
 
@@ -127,7 +169,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
                 className={`px-6 py-4 text-base font-medium ${isParentActive(link) ? colors.active : `${colors.text} ${colors.hover}`} transition-colors w-full text-left break-words`}
               >
                 {t(link.labelKey as keyof typeof t)}
-                <RiArrowDropDownLine className={`absolute right-2 bottom-4 inline w-6 h-6 ml-1 ${link.dropdown ? '' : 'hidden'}`} />
+                <RiArrowDropDownLine className={`absolute right-1 bottom-4 inline w-6 h-6 ml-1 ${link.dropdown ? '' : 'hidden'}`} />
               </button>
             )}
             {/* Dropdown Menu */}

@@ -1,6 +1,6 @@
 import { NavigationLinks, NavLink } from '@/components/shared/NavigationLinks'
 import React from 'react'
-import { sectionContent } from '../../../../content/admission';
+import { sectionContent } from '../../../data/admission';
 import Banner from '@/components/shared/Banner';
 import { getI18n } from '@/locales/server';
 
