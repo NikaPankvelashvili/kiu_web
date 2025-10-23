@@ -98,7 +98,7 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="/faq_page">FAQ</a>
+              <a href="/faq">FAQ</a>
             </li>
           </ul>
         </div>

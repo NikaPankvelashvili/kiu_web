@@ -55,9 +55,9 @@ export default function StudentsPage() {
       />
 
       <div className='my-8'></div>
-      <NavigationLinks links={navigationLinks} color="default" currentSection="default" defaultLabelKey="admission"/>
+      <NavigationLinks links={navigationLinks} color="default" currentSection={section || "default"} defaultLabelKey="students"/>
       {sectionText && (
-        <div className="text-left mt-6 mb-8 ml-4 font-medium">
+        <div className="text-left mt-6 mb-8 ml-12 font-medium">
           {sectionText}
         </div>
       )}
@@ -75,11 +75,6 @@ export default function StudentsPage() {
                 story={student.story}
               />
             ))}
-          </div>
-          <div className="flex justify-center mt-8">
-            <button className="bg-kiuMainDark text-white px-8 py-4 rounded-full hover:bg-kiuMainLight transition-colors duration-300">
-              Read More Stories
-            </button>
           </div>
         </div>
       )}

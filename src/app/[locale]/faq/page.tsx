@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
-import FAQItem from '@/components/faq/FAQItem';
-import { FAQCategoryType } from '@/data/faq';
+import ClientFAQ from './ClientFAQ';
+import { FAQCategoryType } from '@/FAQ_data/faq';
 
 export const metadata: Metadata = {
   title: 'University - Frequently Asked Questions',
@@ -82,33 +82,23 @@ const faqCategories: FAQCategoryType[] = [
 export default function FAQPage() {
   return (
     <>
-      <section className="bg-orange-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center lg:items-start gap-8">
-          <div className="lg:w-2/3 text-center lg:text-left">
-            <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
+      <header className="py-12 bg-gray-50 mb-8">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center">
+            <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4">
               Frequently Asked Questions
             </h1>
-            <p className="text-lg sm:text-xl text-gray-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              At our <span className="text-green-700 font-semibold">esteemed University</span>, we believe in providing all the information you need to understand the main idea of this university. That's why we've compiled answers to our most common questions regarding{' '}
-              <span className="text-green-700 font-semibold">admissions, academics, campus life, and many more</span>. We aim to make your journey with us as smooth and informed as possible.
+            <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+              Find answers to common questions about admissions, academics, campus life, and services. Use the search or browse categories to quickly find what you need.
             </p>
+            <p className="mt-4 text-sm text-kiuMainDark font-medium">Still need help? Contact Admissions or Student Services.</p>
           </div>
         </div>
-      </section>
-      <div className="container mx-auto px-4 py-12 max-w-4xl">
-        {faqCategories.map((category) => (
-          <div key={category.id} className="mb-12">
-            <h2 className="text-3xl font-bold text-green-700 text-center mb-8 mt-4">
-              {category.title}
-            </h2>
-            <div className="border-t border-gray-300">
-              {category.faqs.map((faq) => (
-                <FAQItem key={faq.id} item={faq} />
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
+      </header>
+
+      <main className="max-w-6xl mx-auto px-4 py-12">
+        <ClientFAQ categories={faqCategories} />
+      </main>
     </>
   );
 }

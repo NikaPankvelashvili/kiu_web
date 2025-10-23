@@ -109,7 +109,7 @@ const ChatbotWidget: React.FC<ChatbotWidgetProps> = ({ locale }) => {
       {/* Chat Bubble Button - toggles the chat window */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="bg-indigo-600 text-white rounded-full p-4 shadow-lg hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50"
+        className="bg-kiuMainDark text-white rounded-full p-4 shadow-lg hover:bg-kiuMainDark/90 focus:outline-none focus:ring-2 focus:ring-kiuMainDark/70 focus:ring-opacity-50"
         aria-label={isOpen ? 'Close chatbot' : 'Open chatbot'}
       >
         <svg
@@ -138,7 +138,7 @@ const ChatbotWidget: React.FC<ChatbotWidgetProps> = ({ locale }) => {
       {isOpen && (
         <div className="absolute bottom-16 right-0 w-80 h-96 bg-white rounded-lg shadow-xl flex flex-col border border-gray-200">
           {/* Chat Window Header */}
-          <div className="bg-indigo-600 text-white p-3 rounded-t-lg flex justify-between items-center">
+          <div className="bg-kiuMainDark text-white p-3 rounded-t-lg flex justify-between items-center">
             <h3 className="font-semibold text-lg">University Bot</h3>
             {/* Close button for the chat window */}
             <button onClick={() => setIsOpen(false)} className="text-white hover:text-gray-200 focus:outline-none">

@@ -1,11 +1,6 @@
-"use client";
-
-import FeaturedNewsCard from "@/components/cards/FeaturedNewsCard"
-import { useNews } from "../context/NewsContext";
+import Pagination from "@/components/pagination/Pagination";
 
 export default function NewsPage() {
-
-  const { newsData } = useNews();
 
   return (
     <div className="bg-white">
@@ -23,34 +18,8 @@ export default function NewsPage() {
         </div>
       </div>
 
-      {/* Content Row */}
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 px-4 md:px-6 py-8">
-        {/* Left Column */}
-        <div className="md:col-span-5">
-          {newsData.slice(0, 3).map((news) => (
-            <FeaturedNewsCard
-              key={news.id}
-              id={news.id}
-              title={news.title}
-              img={news.img}
-              excerpt={news.excerpt}
-            />
-          ))}
-        </div>
-
-        {/* Right Column */}
-        <div className="md:col-span-6">
-          {newsData.slice(3).map((news) => (
-            <FeaturedNewsCard
-              key={news.id}
-              id={news.id}
-              title={news.title}
-              img={news.img}
-              excerpt={news.excerpt}
-            />
-          ))}
-        </div>
-      </div>
+      {/* Pagination Component */}
+      <Pagination />
 
       {/* NEWS AND RESEARCH Section */}
       <div className="py-12 px-8">
