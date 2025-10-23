@@ -1,5 +1,5 @@
 export default {
-  hello: 'Hello',
+  home: 'home',
   programs: "PROGRAMS",
   bachelors: "Bachelors",
   masters: "Masters",
@@ -83,4 +83,24 @@ export default {
   about_office_hours: "Office Hours",
   about_find_us_map: "Find Us on Map",
   about_connect_with_us: "Connect With Us",
+
+  // Program translations
+  program_computer_science: "COMPUTER SCIENCE",
+  program_mathematics: "MATHEMATICS",
+  program_management: "MANAGEMENT",
+  program_design: "DESIGN",
+  program_mathematics_applications: "Mathematics & Applications",
+  program_law: "LAW",
+  program_psychology: "PSYCHOLOGY",
+  program_medicine: "MEDICINE",
+
+  // Program detail page navigation
+  about_the_school: "About the School",
+  about_the_program: "About the Program",
+  program_description: "Program Description",
+  additional_programs: "Additional Programs",
+  program_manager: "Program Manager",
+  academic_staff: "Academic Staff",
+  tuition_fee: "Tuition Fee",
+  funding: "Funding",
 } as const;

@@ -1,5 +1,6 @@
 import SmallNewsCard from '@/components/cards/SmallNewsCard';
 import { ImageCarousel } from '@/components/ImageCarousel';
+import ProgramsSection from '@/components/programs/ProgramsSection';
 import { getI18n } from '@/locales/server';
 
 export default async function Home() {
@@ -23,6 +24,9 @@ export default async function Home() {
           neque dignissimos commodi?
         </p>
       </section>
+
+      <ProgramsSection />
+
       <div className="flex justify-center gap-6 flex-wrap py-10 bg-gray-50">
         <SmallNewsCard
           imgSrc="/assets/1.jpg"
