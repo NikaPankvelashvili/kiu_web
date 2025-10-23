@@ -7,6 +7,7 @@ import Navbar from '@/components/navbar/Navbar';
 import Footer from '@/components/footer/Footer';
 import { NewsProvider } from './context/NewsContext';
 import ChatbotWidget from '@/components/chatbot/ChatbotWidget';
+import { ProjectsProvider } from './context/ProjectsContext';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -36,6 +37,7 @@ export default async function RootLayout({
     <html lang={locale}>
       <I18nProviderClient locale={locale}>
         <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
+          <ProjectsProvider>
           <NewsProvider>
             <Navbar />
             <main className="flex-1">
@@ -43,6 +45,7 @@ export default async function RootLayout({
             </main>
             <Footer />
           </NewsProvider>
+          </ProjectsProvider>
           <ChatbotWidget locale={locale}/>
         </body>
       </I18nProviderClient>
