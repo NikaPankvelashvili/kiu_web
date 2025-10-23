@@ -1,5 +1,5 @@
 export default {
-  hello: 'გამარჯობა',
+  home: 'მთავარი',
   programs: "პროგრამები",
   bachelors: "საბაკალავრო",
   masters: "სამაგისტრო",
@@ -83,4 +83,24 @@ export default {
   about_office_hours: "სამუშაო საათები",
   about_find_us_map: "იპოვეთ რუკაზე",
   about_connect_with_us: "დაგვიკავშირდით",
+
+  // Program translations
+  program_computer_science: "კომპიუტერული მეცნიერება",
+  program_mathematics: "მათემატიკა",
+  program_management: "მენეჯმენტი",
+  program_design: "დიზაინი",
+  program_mathematics_applications: "მათემატიკა და გამოყენებები",
+  program_law: "იურიდიული",
+  program_psychology: "ფსიქოლოგია",
+  program_medicine: "მედიცინა",
+
+  // Program detail page navigation
+  about_the_school: "სკოლის შესახებ",
+  about_the_program: "პროგრამის შესახებ",
+  program_description: "პროგრამის აღწერა",
+  additional_programs: "დამატებითი პროგრამები",
+  program_manager: "პროგრამის მენეჯერი",
+  academic_staff: "აკადემიური პერსონალი",
+  tuition_fee: "სწავლის საფასური",
+  funding: "დაფინანსება",
 } as const;

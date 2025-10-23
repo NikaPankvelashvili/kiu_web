@@ -4,8 +4,13 @@
   --kiuMainLight: #337AB7;
   --kiuMainDark: #1B3D6E;
   --kiuFooter: #192735;
-  --kiuGreenLight: #80b918;
-  --kiuGreenDark: #2B9348;
+  --kiuCS: #F48C06;
+  --kiuMGMT: #DEAB90;
+  --kiuMATH: #FFB700;
+  --kiuDESIGN: #2B9348;
+  --kiuLAW: #8C2F39;
+  --kiuPSY: #7251B5;
+  --kiuMATHAPPLICATIONS: #3C6E71;
 }
 
 @theme inline {
@@ -13,9 +18,14 @@
   --font-mono: var(--font-geist-mono);
   --color-kiuMainLight: var(--kiuMainLight);
   --color-kiuMainDark: var(--kiuMainDark);
-  --color-kiuGreenLight: var(--kiuGreenLight);
-  --color-kiuGreenDark: var(--kiuGreenDark);
   --color-kiuFooter: var(--kiuFooter);
+  --color-kiuCS: var(--kiuCS);
+  --color-kiuMGMT: var(--kiuMGMT);
+  --color-kiuMATH: var(--kiuMATH);
+  --color-kiuDESIGN: var(--kiuDESIGN);
+  --color-kiuLAW: var(--kiuLAW);
+  --color-kiuPSY: var(--kiuPSY);
+  --color-kiuMATHAPPLICATIONS: var(--kiuMATHAPPLICATIONS);
 }
 
 @media (prefers-color-scheme: dark) {
