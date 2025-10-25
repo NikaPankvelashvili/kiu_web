@@ -9,7 +9,7 @@ export default async function MastersPage() {
 
   return (
     <div className="w-full bg-white">
-      <Banner 
+      <Banner
         title={t('masters')}
         imageSrc="/banner.png"
         breadcrumbs={[
@@ -20,12 +20,13 @@ export default async function MastersPage() {
 
       <section className="max-w-[1400px] mx-auto px-4 py-12">
         <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
-          Advance your career with our master's programs designed to deepen your expertise
-          and prepare you for leadership roles in your field.
+          Advance your career with our master&apos;s programs designed to deepen your expertise and
+          prepare you for leadership roles in your field.
         </p>
 
         <ProgramsGrid programs={programs} />
-        <br /><br />
+        <br />
+        <br />
       </section>
     </div>
   );

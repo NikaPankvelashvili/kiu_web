@@ -1,7 +1,7 @@
 'use client';
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+
 import { useI18n } from '@/locales/client';
 import { RiArrowDropDownLine } from 'react-icons/ri';
 import useOutsideClick from '@/hooks/useOutsideClick';
@@ -20,20 +20,30 @@ interface NavigationProps {
   defaultLabelKey?: string;
 }
 
-export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick, color = 'default', currentSection, defaultLabelKey}) => {
+export const NavigationLinks: React.FC<NavigationProps> = ({
+  links,
+  onLinkClick,
+  color = 'default',
+  currentSection,
+  defaultLabelKey,
+}) => {
   const t = useI18n();
-  const pathname = usePathname();
+
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
   const mobileRef = useRef<HTMLDivElement>(null);
   const mobileButtonRef = useRef<HTMLDivElement>(null);
 
-  useOutsideClick(mobileRef, (event) => {
-    if (mobileButtonRef.current?.contains(event.target as Node)) return;
-    setMobileMenuOpen(false);
-    setActiveDropdown(null);
-  }, mobileMenuOpen);
+  useOutsideClick(
+    mobileRef,
+    (event) => {
+      if (mobileButtonRef.current?.contains(event.target as Node)) return;
+      setMobileMenuOpen(false);
+      setActiveDropdown(null);
+    },
+    mobileMenuOpen
+  );
 
   const colorClasses = {
     default: {
@@ -126,7 +136,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
       }
     }
 
-    return defaultLabelKey || links[0]?.labelKey || "";
+    return defaultLabelKey || links[0]?.labelKey || '';
   };
 
   const handleLinkClick = (href?: string) => {
@@ -146,30 +156,30 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
       {/* Desktop Navigation */}
       <div className="hidden lg:flex items-start space-x-1 flex-wrap">
         {links.map((link) => (
-            <div
+          <div
             key={link.labelKey}
             className="relative group max-w-[200px]"
             onMouseEnter={() => link.dropdown && setActiveDropdown(link.labelKey)}
             onMouseLeave={() => setActiveDropdown(null)}
-            >
+          >
             {link.href ? (
               <Link
                 href={link.href}
                 onClick={() => handleLinkClick(link.href)}
                 className={`px-3 py-4 text-base font-medium transition-colors inline-block break-words ${
-                  isActive(link.href)
-                    ? colors.active
-                    : `${colors.text} ${colors.hover}`
+                  isActive(link.href) ? colors.active : `${colors.text} ${colors.hover}`
                 }`}
               >
-                {t(link.labelKey as keyof typeof t) }
+                {t(link.labelKey as keyof typeof t)}
               </Link>
             ) : (
               <button
                 className={`px-6 py-4 text-base font-medium ${isParentActive(link) ? colors.active : `${colors.text} ${colors.hover}`} transition-colors w-full text-left break-words`}
               >
                 {t(link.labelKey as keyof typeof t)}
-                <RiArrowDropDownLine className={`absolute right-1 bottom-4 inline w-6 h-6 ml-1 ${link.dropdown ? '' : 'hidden'}`} />
+                <RiArrowDropDownLine
+                  className={`absolute right-1 bottom-4 inline w-6 h-6 ml-1 ${link.dropdown ? '' : 'hidden'}`}
+                />
               </button>
             )}
             {/* Dropdown Menu */}
@@ -181,9 +191,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
                     href={dropdownLink.href || '#'}
                     onClick={() => handleLinkClick(dropdownLink.href)}
                     className={`block px-6 py-3 text-sm transition-colors whitespace-nowrap ${
-                      isActive(dropdownLink.href)
-                        ? colors.active
-                        : `${colors.text} ${colors.hover}`
+                      isActive(dropdownLink.href) ? colors.active : `${colors.text} ${colors.hover}`
                     }`}
                   >
                     {t(dropdownLink.labelKey as keyof typeof t)}
@@ -195,22 +203,26 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
         ))}
       </div>
       {/* Mobile dropdown button */}
-      <div ref={mobileButtonRef} className="lg:hidden flex items-center justify-between py-4" 
+      <div
+        ref={mobileButtonRef}
+        className="lg:hidden flex items-center justify-between py-4"
         onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
       >
         <span className={`${colors.text} font-semibold text-lg`}>
           {t(getCurrentLabelKey() as keyof typeof t)}
         </span>
-        <button
-          className={`${colors.text} p-2`}
-          aria-label="Toggle menu"
-        >
-        <RiArrowDropDownLine className={`w-8 h-8 transition-transform ${mobileMenuOpen ? 'rotate-180' : ''}`} />
+        <button className={`${colors.text} p-2`} aria-label="Toggle menu">
+          <RiArrowDropDownLine
+            className={`w-8 h-8 transition-transform ${mobileMenuOpen ? 'rotate-180' : ''}`}
+          />
         </button>
       </div>
       {/* Mobile Navigation */}
       {mobileMenuOpen && (
-        <div ref={mobileRef} className="lg:hidden absolute left-0 right-0 bg-white border-b border-gray-200 shadow-lg z-40">
+        <div
+          ref={mobileRef}
+          className="lg:hidden absolute left-0 right-0 bg-white border-b border-gray-200 shadow-lg z-40"
+        >
           {links.map((link) => (
             <div key={link.labelKey} className="relative sm:px-2 px-0">
               {link.href ? (
@@ -218,9 +230,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
                   href={link.href}
                   onClick={() => handleLinkClick(link.href)}
                   className={`block px-4 py-3 text-base font-medium break-words ${
-                    isActive(link.href)
-                      ? colors.active
-                      : `${colors.text} ${colors.hover}`
+                    isActive(link.href) ? colors.active : `${colors.text} ${colors.hover}`
                   }`}
                 >
                   {t(link.labelKey as keyof typeof t)}
@@ -232,7 +242,7 @@ export const NavigationLinks: React.FC<NavigationProps> = ({ links, onLinkClick,
                     className={`w-full text-left px-4 py-3 text-base font-medium ${isParentActive(link) ? colors.active : `${colors.text} ${colors.hover}`} flex items-center justify-between break-words`}
                   >
                     {t(link.labelKey as keyof typeof t)}
-                    <RiArrowDropDownLine className='mr-1.5 min-w-8 min-h-8 transition-transform' />
+                    <RiArrowDropDownLine className="mr-1.5 min-w-8 min-h-8 transition-transform" />
                   </button>
                   {link.dropdown && activeDropdown === link.labelKey && (
                     <div className="bg-gray-50">

@@ -1,22 +1,22 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import ProjectCard from "@/components/cards/ProjectCard";
-import Banner from "@/components/shared/Banner";
+import { useState } from 'react';
+import ProjectCard from '@/components/cards/ProjectCard';
+import Banner from '@/components/shared/Banner';
 import { useProjects } from '../context/ProjectsContext';
+import { IoSearchSharp } from 'react-icons/io5';
 
-const categories = ["All", "AI/ML", "Mobile", "Research", "Development", "Web"];
-const statuses = ["All", "Completed", "Ongoing", "Upcoming"];
+const categories = ['All', 'AI/ML', 'Mobile', 'Research', 'Development', 'Web'];
+const statuses = ['All', 'Completed', 'Ongoing', 'Upcoming'];
 
 export default function ProjectsPage() {
-  const [selectedCategory, setSelectedCategory] = useState("All");
-  const [selectedStatus, setSelectedStatus] = useState("All");
+  const [selectedCategory, setSelectedCategory] = useState('All');
+  const [selectedStatus, setSelectedStatus] = useState('All');
   const { projectsData } = useProjects();
 
-  const filteredProjects = projectsData.filter(project => {
-    const categoryMatch = selectedCategory === "All" || project.category === selectedCategory;
-    const statusMatch = selectedStatus === "All" ||
-      project.status === selectedStatus.toLowerCase();
+  const filteredProjects = projectsData.filter((project) => {
+    const categoryMatch = selectedCategory === 'All' || project.category === selectedCategory;
+    const statusMatch = selectedStatus === 'All' || project.status === selectedStatus.toLowerCase();
     return categoryMatch && statusMatch;
   });
 
@@ -27,8 +27,8 @@ export default function ProjectsPage() {
         title="PROJECTS"
         subtitle="explore innovative projects developed by our talented students and faculty"
         breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Projects", current: true }
+          { label: 'Home', href: '/' },
+          { label: 'Projects', current: true },
         ]}
         locale="en"
       />
@@ -45,8 +45,8 @@ export default function ProjectsPage() {
                   onClick={() => setSelectedCategory(category)}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-colors duration-300 ${
                     selectedCategory === category
-                      ? "bg-kiuMainDark text-white"
-                      : "bg-white text-gray-700 hover:bg-gray-100"
+                      ? 'bg-kiuMainDark text-white'
+                      : 'bg-white text-gray-700 hover:bg-gray-100'
                   }`}
                 >
                   {category}
@@ -62,8 +62,8 @@ export default function ProjectsPage() {
                   onClick={() => setSelectedStatus(status)}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-colors duration-300 ${
                     selectedStatus === status
-                      ? "bg-kiuMainDark text-white"
-                      : "bg-white text-gray-700 hover:bg-gray-100"
+                      ? 'bg-kiuMainDark text-white'
+                      : 'bg-white text-gray-700 hover:bg-gray-100'
                   }`}
                 >
                   {status}
