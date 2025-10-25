@@ -1,6 +1,6 @@
 "use client";
 import React, { useMemo, useState } from 'react';
-import { FAQCategoryType } from '@/FAQ_data/faq';
+import { FAQCategoryType } from '@/data/faq';
 
 type Props = {
   categories: FAQCategoryType[];

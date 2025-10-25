@@ -38,7 +38,7 @@ export default async function BachelorsDetailPage({
   searchParams,
 }: BachelorsDetailPageProps) {
   const { slug } = await params;
-  const section = searchParams.section ?? "about-the-school";
+  const section = searchParams.section ?? 'about-the-school';
   const t = await getI18n();
 
   // Get program data
@@ -50,28 +50,40 @@ export default async function BachelorsDetailPage({
   // Navigation links for program detail page
   const navigationLinks: NavLink[] = [
     { labelKey: 'about_the_school', href: `/programs/bachelors/${slug}?section=about-the-school` },
-    { labelKey: 'about_the_program', href: `/programs/bachelors/${slug}?section=about-the-program` },
-    { 
-      labelKey: 'program_description', 
-      dropdown: [
-        { labelKey: 'program_description', href: `/programs/bachelors/${slug}?section=program-description` },
-        { labelKey: 'additional_programs', href: `/programs/bachelors/${slug}?section=additional-programs` }
-      ]
+    {
+      labelKey: 'about_the_program',
+      href: `/programs/bachelors/${slug}?section=about-the-program`,
     },
-    { 
+    {
+      labelKey: 'program_description',
+      dropdown: [
+        {
+          labelKey: 'program_description',
+          href: `/programs/bachelors/${slug}?section=program-description`,
+        },
+        {
+          labelKey: 'additional_programs',
+          href: `/programs/bachelors/${slug}?section=additional-programs`,
+        },
+      ],
+    },
+    {
       labelKey: 'academic_staff',
       dropdown: [
-        { labelKey: 'program_manager', href: `/programs/bachelors/${slug}?section=program-manager` },
-        { labelKey: 'academic_staff', href: `/programs/bachelors/${slug}?section=academic-staff` }
-      ]
+        {
+          labelKey: 'program_manager',
+          href: `/programs/bachelors/${slug}?section=program-manager`,
+        },
+        { labelKey: 'academic_staff', href: `/programs/bachelors/${slug}?section=academic-staff` },
+      ],
     },
-    { 
-      labelKey: 'tuition_fee', 
+    {
+      labelKey: 'tuition_fee',
       dropdown: [
         { labelKey: 'tuition_fee', href: `/programs/bachelors/${slug}?section=tuition-fee` },
-        { labelKey: 'funding', href: `/programs/bachelors/${slug}?section=funding` }
-      ]
-    }
+        { labelKey: 'funding', href: `/programs/bachelors/${slug}?section=funding` },
+      ],
+    },
   ];
 
   // Content for different sections
@@ -147,24 +159,27 @@ export default async function BachelorsDetailPage({
 
   return (
     <div>
-      <Banner 
-        imageSrc={program.imagePath} 
-        title={t(program.titleKey as any, { defaultValue: program.titleKey })} 
+      <Banner
+        imageSrc={program.imagePath}
+        title={t(program.titleKey as keyof typeof import('@/locales/en').default)}
         subtitle={`${t('bachelors')} Program`}
         breadcrumbs={[
           { label: t('home'), href: '/' },
           { label: t('bachelors'), href: 'programs/bachelors' },
-          { label: t(program.titleKey as any, { defaultValue: program.titleKey }), current: true }
+          {
+            label: t(program.titleKey as keyof typeof import('@/locales/en').default),
+            current: true,
+          },
         ]}
       />
-      <div className='my-8'></div>
-      <NavigationLinks 
-        links={navigationLinks} 
-        color={getProgramColor(program.slug)} 
-        currentSection={section} 
+      <div className="my-8"></div>
+      <NavigationLinks
+        links={navigationLinks}
+        color={getProgramColor(program.slug)}
+        currentSection={section}
         defaultLabelKey="about_the_school"
       />
-      <div className='mb-50 mt-10 md:mx-20 mx-10'>
+      <div className="mb-50 mt-10 md:mx-20 mx-10">
         <div dangerouslySetInnerHTML={{ __html: getSectionContent(section) }} />
       </div>
     </div>
